@@ -3,6 +3,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -158,6 +159,93 @@ def wuzzuf():
     return out
 
 
+# ---------- contacts: apply link / WhatsApp / email ----------
+WA_LINK = re.compile(r"wa\.me|whatsapp\.com", re.I)
+WA_WORD = re.compile(r"whats\s*app|واتس|وتس", re.I)
+EMAIL = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.[A-Za-z]{2,}")
+PHONE = re.compile(r"(?<!\d)(\+?\d[\d\s\-()]{8,16}\d)(?!\d)")
+SKIP_LINK = re.compile(r"(^|\.|/)t\.me/|telegram\.me/|linkedin\.com", re.I)
+
+
+def wa_from_number(raw):
+    digits = re.sub(r"\D", "", raw)
+    if raw.strip().startswith("+"):
+        pass
+    elif digits.startswith("00"):
+        digits = digits[2:]
+    elif digits.startswith("01") and len(digits) == 11:
+        digits = "20" + digits[1:]
+    elif digits.startswith("1") and len(digits) == 10:
+        digits = "20" + digits
+    return "https://wa.me/" + digits if 10 <= len(digits) <= 15 else None
+
+
+def extract_contacts(text, hrefs):
+    """Returns any of: apply_url (external link), whatsapp (wa.me link), email."""
+    out, ext = {}, None
+    for h in hrefs:
+        h = html.unescape(h)
+        if h.lower().startswith("mailto:"):
+            out.setdefault("email", h[7:].split("?")[0])
+        elif WA_LINK.search(h):
+            out.setdefault("whatsapp", h)
+        elif h.startswith("http") and not SKIP_LINK.search(h):
+            ext = ext or h
+    if ext:
+        out["apply_url"] = ext
+    if "email" not in out:
+        m = EMAIL.search(text or "")
+        if m:
+            out["email"] = m.group(0)
+    if "whatsapp" not in out and WA_WORD.search(text or ""):
+        lines = (text or "").split("\n")
+        for i, l in enumerate(lines):
+            if not WA_WORD.search(l):
+                continue
+            for cand in (l, lines[i + 1] if i + 1 < len(lines) else ""):
+                m = PHONE.search(cand)
+                w = wa_from_number(m.group(1)) if m else None
+                if w:
+                    out["whatsapp"] = w
+                    break
+            if "whatsapp" in out:
+                break
+    return out
+
+
+# ---------- LinkedIn per-job check (open/closed + real apply link) ----------
+RECHECK = timedelta(hours=3)
+
+
+def li_job_id(url):
+    m = re.search(r"(\d{7,})/?$", url.split("?")[0])
+    return m.group(1) if m else None
+
+
+def enrich_linkedin(j, now):
+    jid = li_job_id(j["url"])
+    if not jid:
+        raise ValueError("no job id in " + j["url"])
+    page = get_text(f"https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/{jid}")
+    j["closed"] = bool(re.search(r"No longer accepting applications", page, re.I))
+    body = re.search(r"show-more-less-html__markup[^>]*>(.*?)</div>", page, re.S)
+    raw = body.group(1) if body else ""
+    text = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<br\s*/?>|</p>|</li>", "\n", raw)))
+    text = "\n".join(l for l in (re.sub(r"\s+", " ", x).strip() for x in text.split("\n")) if l)
+    j["description"] = text[:2000]
+    c = extract_contacts(text, re.findall(r'href="([^"]+)"', raw))
+    ext = re.search(r"externalApply/\d+\?url=([^&\"\\\s<]+)", page)
+    if ext:
+        c["apply_url"] = urllib.parse.unquote(ext.group(1))
+    j["apply_url"] = c.get("apply_url") or j["url"]
+    for k in ("whatsapp", "email"):
+        if c.get(k):
+            j[k] = c[k]
+        else:
+            j.pop(k, None)
+    j["checked"] = now.isoformat()
+
+
 # ---------- Telegram public channels (t.me/s/<channel>) ----------
 TELEGRAM = CFG.get("telegram", ["SWQJobsEG", "OPENVACANCIES2022", "TechJobs0", "Turky2024"])
 UNSPECIFIED = "البلد غير مذكور"
@@ -198,14 +286,17 @@ def parse_telegram(page, channel):
         lines = [re.sub(r"\s+", " ", l).strip() for l in text.split("\n")]
         title = (next((l for l in lines if l and TG_KW.search(l)), None)
                  or next((l for l in lines if l), "Job post"))[:120]
-        links = [h for h in re.findall(r'href="(https?://[^"]+)"', raw)
-                 if not re.search(r"(^|\.)t\.me/|telegram\.me/", h)]
+        desc = "\n".join(l for l in lines if l)
+        c = extract_contacts(desc, re.findall(r'href="([^"]+)"', raw))
         d = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
         url = "https://t.me/" + post.group(1)
         j = mk(title, "@" + channel, loc, url, d.group(1) if d else "", "Telegram",
-               remote=remote, apply_url=html.unescape(links[0]) if links else None)
+               remote=remote, apply_url=c.get("apply_url"))
         j["unspecified"] = loc == UNSPECIFIED
-        j["description"] = "\n".join(l for l in lines if l)[:2000]
+        j["description"] = desc[:2000]
+        for k in ("whatsapp", "email"):
+            if c.get(k):
+                j[k] = c[k]
         out.append(j)
     return out
 
@@ -305,13 +396,44 @@ def main():
         if j["url"] in seen or not title_ok or not allowed(j):
             continue
         seen.add(j["url"])
-        j["first_seen"] = old.get(j["url"], {}).get("first_seen", now.isoformat())
+        o = old.get(j["url"], {})
+        if j["source"] == "LinkedIn" and o.get("checked"):
+            for k in ("closed", "checked", "description", "apply_url", "whatsapp", "email"):
+                if k in o:
+                    j[k] = o[k]
+        j["first_seen"] = o.get("first_seen", now.isoformat())
         if now - datetime.fromisoformat(j["first_seen"]) > timedelta(days=KEEP_DAYS):
             continue
         j["posted"] = posted_time(j, j["first_seen"]).isoformat()
         jobs.append(j)
 
     jobs.sort(key=lambda j: parse_dt(j["posted"]), reverse=True)
+
+    # LinkedIn: check each job (newest first): still accepting applicants? real apply link?
+    fresh, again = 25, 10
+    for j in jobs:
+        if j["source"] != "LinkedIn":
+            continue
+        chk = parse_dt(j.get("checked")) if j.get("checked") else None
+        if chk is None:
+            if fresh <= 0:
+                continue
+            fresh -= 1
+        else:
+            if j.get("closed") or now - chk < RECHECK or again <= 0:
+                continue
+            again -= 1
+        try:
+            enrich_linkedin(j, now)
+            time.sleep(2.5)
+        except urllib.error.HTTPError as e:
+            print("linkedin job check stopped:", e)
+            if e.code == 429:
+                break
+        except Exception as e:
+            print("linkedin job check failed:", e)
+    print("linkedin checked:", sum(1 for j in jobs if j.get("checked")),
+          "closed:", sum(1 for j in jobs if j.get("closed")))
     json.dump({"updated": now.isoformat(), "meta": meta, "jobs": jobs},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(jobs), "jobs saved")
