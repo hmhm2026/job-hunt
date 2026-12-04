@@ -196,7 +196,8 @@ def parse_telegram(page, channel):
         else:
             loc, remote = UNSPECIFIED, False
         lines = [re.sub(r"\s+", " ", l).strip() for l in text.split("\n")]
-        title = next((l for l in lines if l), "Job post")[:120]
+        title = (next((l for l in lines if l and TG_KW.search(l)), None)
+                 or next((l for l in lines if l), "Job post"))[:120]
         links = [h for h in re.findall(r'href="(https?://[^"]+)"', raw)
                  if not re.search(r"(^|\.)t\.me/|telegram\.me/", h)]
         d = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
@@ -262,6 +263,8 @@ def main():
     for name, fn in (("LinkedIn", linkedin), ("Telegram", telegram)):
         last = attempted.get(name)
         due = not last or now - datetime.fromisoformat(last) >= INTERVAL
+        if name == "Telegram" and any(j.get("source") == "Telegram" and "description" not in j for j in old_jobs):
+            due = True  # old saved posts have no details yet: refetch now
         if due:
             attempted[name] = now.isoformat()
             try:
