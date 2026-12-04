@@ -228,6 +228,26 @@ def telegram():
     return out
 
 
+# ---------- posting time ----------
+def parse_dt(s):
+    try:
+        d = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+    except Exception:
+        return None
+    return (d if d.tzinfo else d.replace(tzinfo=timezone.utc)).astimezone(timezone.utc)
+
+
+def posted_time(j, first_seen):
+    """Real posting time. Date-only values (LinkedIn) are capped at end of that day."""
+    raw = j.get("date") or ""
+    d, fs = parse_dt(raw), parse_dt(first_seen)
+    if not d:
+        return fs
+    if len(raw) <= 10:
+        return min(fs, d + timedelta(hours=23, minutes=59))
+    return d
+
+
 # ---------- main ----------
 def allowed(j):
     """Egypt: any job. Outside Egypt: remote only. Telegram posts with no country stay, labelled."""
@@ -288,9 +308,10 @@ def main():
         j["first_seen"] = old.get(j["url"], {}).get("first_seen", now.isoformat())
         if now - datetime.fromisoformat(j["first_seen"]) > timedelta(days=KEEP_DAYS):
             continue
+        j["posted"] = posted_time(j, j["first_seen"]).isoformat()
         jobs.append(j)
 
-    jobs.sort(key=lambda j: j["first_seen"], reverse=True)
+    jobs.sort(key=lambda j: parse_dt(j["posted"]), reverse=True)
     json.dump({"updated": now.isoformat(), "meta": meta, "jobs": jobs},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(len(jobs), "jobs saved")

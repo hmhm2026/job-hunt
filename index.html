@@ -45,7 +45,8 @@ summary{cursor:pointer;color:var(--ac);font-size:.9rem}
 </div>
 <script>
 const DAY = 864e5;
-const isNew = j => Date.now() - Date.parse(j.first_seen) < DAY;
+const posted = j => Date.parse(j.posted || j.date || j.first_seen) || 0;
+const isNew = j => Date.now() - posted(j) < DAY;
 const TABS = [
   {id:"all", label:"الكل",                  f: j => true},
   {id:"li",  label:"LinkedIn (آخر 24 ساعة)", f: j => j.source === "LinkedIn" && isNew(j)},
@@ -58,7 +59,7 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
 
 function ago(j){
-  const t = Date.parse(j.date) || Date.parse(j.first_seen);
+  const t = posted(j);
   if(!t) return "";
   const h = (Date.now()-t)/36e5;
   if(h<1) return "من أقل من ساعة";
@@ -105,7 +106,7 @@ function render(){
 
 function load(){
   fetch("jobs.json?"+Date.now(), {cache:"no-store"}).then(r=>r.json()).then(d=>{
-    JOBS = d.jobs;
+    JOBS = d.jobs.slice().sort((a, b) => posted(b) - posted(a));
     document.getElementById("upd").textContent =
       "آخر تحديث: " + new Date(d.updated).toLocaleString("ar-EG") + " · الصفحة بتتجدد كل دقيقتين";
     render();
