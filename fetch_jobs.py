@@ -204,6 +204,7 @@ def parse_telegram(page, channel):
         j = mk(title, "@" + channel, loc, url, d.group(1) if d else "", "Telegram",
                remote=remote, apply_url=html.unescape(links[0]) if links else None)
         j["unspecified"] = loc == UNSPECIFIED
+        j["description"] = "\n".join(l for l in lines if l)[:2000]
         out.append(j)
     return out
 

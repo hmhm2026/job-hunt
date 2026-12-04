@@ -26,6 +26,9 @@ input{width:100%;background:var(--card);color:var(--tx);border:1px solid #334155
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
 .btn{background:var(--ac);color:#0f172a;text-decoration:none;font-weight:600;border-radius:8px;padding:8px 14px;font-size:.9rem}
 .btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--ac);font-size:.9rem}
+.desc{white-space:pre-wrap;word-break:break-word;background:#0f172a;border-radius:8px;padding:10px;margin-top:8px;font-size:.9rem;line-height:1.6}
 </style>
 </head>
 <body>
@@ -91,6 +94,7 @@ function render(){
         ${j.remote ? '<span class="tag rem">Remote</span>' : ''}
         <span class="tag">${esc(j.source)}</span><span class="mut">${ago(j)}</span>
       </div>
+      ${j.description ? `<details><summary>عرض التفاصيل</summary><div class="desc">${esc(j.description)}</div></details>` : ""}
       <div class="row">
         <a class="btn" target="_blank" rel="noopener" href="${esc(apply)}">قدّم الآن</a>
         ${post !== apply ? `<a class="btn alt" target="_blank" rel="noopener" href="${esc(post)}">رابط الإعلان</a>` : ""}
