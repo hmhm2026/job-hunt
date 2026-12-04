@@ -1,10 +1,36 @@
+import html
 import json
 import os
+import re
+import time
+import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
-cfg = json.load(open("config.json", encoding="utf-8"))
-KW = [k.lower() for k in cfg["keywords"]]
+HERE = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
+KW = [k.lower() for k in CFG["keywords"]]
+QUERIES = CFG.get("search_queries", ["QA Engineer"])
+INTERVAL = timedelta(minutes=CFG.get("scrape_interval_minutes", 30))
+KEEP_DAYS = 30
+
+EGYPT = re.compile(
+    r"egypt|cairo|giza|alexandria|mansoura|tanta|smart village|new capital|maadi|nasr city|"
+    r"heliopolis|6th of october|sheikh zayed|ismailia|suez|assiut|مصر|القاهرة|الجيزة|الإسكندرية|المنصورة",
+    re.I,
+)
+REMOTE = re.compile(r"remote|work from home|wfh|anywhere|worldwide", re.I)
+
+BROWSER_UA = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+)
+
+
+def get_text(url):
+    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept-Language": "en-US,en;q=0.9"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "replace")
 
 
 def get(url):
@@ -13,75 +39,188 @@ def get(url):
         return json.loads(r.read().decode("utf-8"))
 
 
+def clean(s):
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
 def iso(v):
     try:
         if isinstance(v, (int, float)):
             if v > 1e11:
                 v /= 1000
             return datetime.fromtimestamp(v, timezone.utc).isoformat()
-        return str(v)
+        return str(v or "")
     except Exception:
         return ""
 
 
+def mk(title, company, location, url, date, source, remote=False, apply_url=None):
+    return dict(
+        title=clean(title), company=clean(company), location=clean(location),
+        url=url, apply_url=apply_url or url, date=date or "", source=source, remote=bool(remote),
+    )
+
+
+# ---------- API sources ----------
 def remotive():
     d = get("https://remotive.com/api/remote-jobs?category=qa")
-    return [dict(title=j["title"], company=j["company_name"], location=j.get("candidate_required_location", "Remote"),
-                 url=j["url"], date=iso(j.get("publication_date")), source="Remotive") for j in d["jobs"]]
+    return [mk(j["title"], j["company_name"], j.get("candidate_required_location") or "Remote",
+               j["url"], iso(j.get("publication_date")), "Remotive", remote=True) for j in d["jobs"]]
 
 
 def arbeitnow():
     d = get("https://www.arbeitnow.com/api/job-board-api")
-    return [dict(title=j["title"], company=j["company_name"], location=j.get("location", ""),
-                 url=j["url"], date=iso(j.get("created_at")), source="Arbeitnow") for j in d["data"]]
+    return [mk(j["title"], j["company_name"], j.get("location", ""), j["url"],
+               iso(j.get("created_at")), "Arbeitnow", remote=j.get("remote", False)) for j in d["data"]]
 
 
 def remoteok():
     d = get("https://remoteok.com/api")
-    return [dict(title=j["position"], company=j["company"], location=j.get("location") or "Remote",
-                 url=j["url"], date=iso(j.get("date")), source="RemoteOK") for j in d if "position" in j]
+    return [mk(j["position"], j["company"], j.get("location") or "Remote", j["url"],
+               iso(j.get("date")), "RemoteOK", remote=True) for j in d if "position" in j]
 
 
 def greenhouse(token):
     d = get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs")
-    return [dict(title=j["title"], company=token.title(), location=(j.get("location") or {}).get("name", ""),
-                 url=j["absolute_url"], date=iso(j.get("updated_at")), source="Greenhouse") for j in d["jobs"]]
+    return [mk(j["title"], token.title(), (j.get("location") or {}).get("name", ""),
+               j["absolute_url"], iso(j.get("updated_at")), "Greenhouse") for j in d["jobs"]]
 
 
 def lever(token):
     d = get(f"https://api.lever.co/v0/postings/{token}?mode=json")
-    return [dict(title=j["text"], company=token.title(), location=(j.get("categories") or {}).get("location", ""),
-                 url=j["hostedUrl"], date=iso(j.get("createdAt")), source="Lever") for j in d]
+    return [mk(j["text"], token.title(), (j.get("categories") or {}).get("location", ""),
+               j["hostedUrl"], iso(j.get("createdAt")), "Lever",
+               remote=(j.get("workplaceType") == "remote"), apply_url=j.get("applyUrl")) for j in d]
 
 
-tasks = [remotive, arbeitnow, remoteok]
-tasks += [(lambda t=t: greenhouse(t)) for t in cfg.get("greenhouse", [])]
-tasks += [(lambda t=t: lever(t)) for t in cfg.get("lever", [])]
+# ---------- scraped sources (public search pages, best effort) ----------
+def parse_linkedin(page, remote):
+    out = []
+    for card in re.split(r"<li\b", page)[1:]:
+        u = re.search(r'href="(https://[^"]*linkedin\.com/jobs/view/[^"]+)"', card)
+        t = re.search(r"base-search-card__title[^>]*>(.*?)</h3>", card, re.S)
+        if not (u and t):
+            continue
+        c = re.search(r"base-search-card__subtitle[^>]*>(.*?)</h4>", card, re.S)
+        l = re.search(r"job-search-card__location[^>]*>(.*?)</span>", card, re.S)
+        d = re.search(r'datetime="([^"]+)"', card)
+        out.append(mk(t.group(1), c.group(1) if c else "", l.group(1) if l else "",
+                      html.unescape(u.group(1)).split("?")[0], d.group(1) if d else "",
+                      "LinkedIn", remote=remote))
+    return out
 
-found = []
-for t in tasks:
-    try:
-        found += t()
-    except Exception as e:
-        print("source failed:", e)
 
-old = {}
-if os.path.exists("jobs.json"):
-    try:
-        old = {j["url"]: j for j in json.load(open("jobs.json", encoding="utf-8"))["jobs"]}
-    except Exception:
-        pass
+def linkedin():
+    out = []
+    modes = [(CFG.get("search_location", "Egypt"), False), ("Worldwide", True)]
+    for q in QUERIES:
+        for loc, remote in modes:
+            for start in (0, 25):
+                params = {"keywords": q, "location": loc, "f_TPR": "r86400", "start": start}
+                if remote:
+                    params["f_WT"] = "2"
+                url = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?" + urllib.parse.urlencode(params)
+                try:
+                    page = get_text(url)
+                except Exception as e:
+                    print("linkedin request failed:", e)
+                    time.sleep(3)
+                    break
+                cards = parse_linkedin(page, remote)
+                out += cards
+                time.sleep(1.5)
+                if len(cards) < 10:
+                    break
+    return out
 
-now = datetime.now(timezone.utc).isoformat()
-jobs, seen = [], set()
-for j in found:
-    title = (j.get("title") or "").lower()
-    if not any(k in title for k in KW) or j["url"] in seen:
-        continue
-    seen.add(j["url"])
-    j["first_seen"] = old.get(j["url"], {}).get("first_seen", now)
-    jobs.append(j)
 
-jobs.sort(key=lambda j: j.get("date") or j["first_seen"], reverse=True)
-json.dump({"updated": now, "jobs": jobs}, open("jobs.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(len(jobs), "jobs saved")
+def parse_wuzzuf(page):
+    out = []
+    for m in re.finditer(r'<h2[^>]*>\s*<a[^>]*href="(/jobs/p/[^"]+)"[^>]*>(.*?)</a>', page, re.S):
+        window = page[m.end(): m.end() + 2500]
+        c = re.search(r'href="/jobs/careers/[^"]*"[^>]*>(.*?)</a>', window, re.S)
+        l = re.search(r">([^<>]{0,80}Egypt)<", window)
+        company = re.sub(r"\s*-\s*$", "", clean(c.group(1))) if c else ""
+        loc = clean(l.group(1)) if l else "Egypt"
+        if not EGYPT.search(loc):
+            loc += ", Egypt"
+        out.append(mk(m.group(2), company, loc, "https://wuzzuf.net" + m.group(1).split("?")[0], "", "Wuzzuf"))
+    return out
+
+
+def wuzzuf():
+    out = []
+    for q in QUERIES:
+        url = "https://wuzzuf.net/search/jobs/?a=hpb&q=" + urllib.parse.quote(q)
+        out += parse_wuzzuf(get_text(url))
+        time.sleep(1.5)
+    return out
+
+
+# ---------- main ----------
+def allowed(j):
+    """Egypt: any job. Outside Egypt: remote only."""
+    loc = j.get("location") or ""
+    return bool(j.get("remote") or EGYPT.search(loc) or REMOTE.search(loc))
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    path = os.path.join(HERE, "jobs.json")
+    old_jobs, meta = [], {}
+    if os.path.exists(path):
+        try:
+            data = json.load(open(path, encoding="utf-8"))
+            old_jobs, meta = data.get("jobs", []), data.get("meta", {})
+        except Exception:
+            pass
+    old = {j["url"]: j for j in old_jobs}
+
+    tasks = [remotive, arbeitnow, remoteok]
+    tasks += [(lambda t=t: greenhouse(t)) for t in CFG.get("greenhouse", [])]
+    tasks += [(lambda t=t: lever(t)) for t in CFG.get("lever", [])]
+
+    found = []
+    for t in tasks:
+        try:
+            found += t()
+        except Exception as e:
+            print("source failed:", e)
+
+    attempted = meta.setdefault("attempted", {})
+    for name, fn in (("LinkedIn", linkedin), ("Wuzzuf", wuzzuf)):
+        last = attempted.get(name)
+        due = not last or now - datetime.fromisoformat(last) >= INTERVAL
+        if due:
+            attempted[name] = now.isoformat()
+            try:
+                res = fn()
+                print(name, "scraped:", len(res))
+                if res:
+                    found += res
+                    continue
+                print(name, "returned nothing, keeping previous results")
+            except Exception as e:
+                print(name, "failed, keeping previous results:", e)
+        found += [j for j in old_jobs if j.get("source") == name]
+
+    jobs, seen = [], set()
+    for j in found:
+        title = (j.get("title") or "").lower()
+        if j["url"] in seen or not any(k in title for k in KW) or not allowed(j):
+            continue
+        seen.add(j["url"])
+        j["first_seen"] = old.get(j["url"], {}).get("first_seen", now.isoformat())
+        if now - datetime.fromisoformat(j["first_seen"]) > timedelta(days=KEEP_DAYS):
+            continue
+        jobs.append(j)
+
+    jobs.sort(key=lambda j: j["first_seen"], reverse=True)
+    json.dump({"updated": now.isoformat(), "meta": meta, "jobs": jobs},
+              open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(len(jobs), "jobs saved")
+
+
+if __name__ == "__main__":
+    main()
