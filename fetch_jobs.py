@@ -129,7 +129,7 @@ def linkedin():
                     break
                 cards = parse_linkedin(page, remote)
                 out += cards
-                time.sleep(1.5)
+                time.sleep(3)
                 if len(cards) < 10:
                     break
     return out
@@ -189,7 +189,8 @@ def main():
             print("source failed:", e)
 
     attempted = meta.setdefault("attempted", {})
-    for name, fn in (("LinkedIn", linkedin), ("Wuzzuf", wuzzuf)):
+    # Wuzzuf blocks GitHub's servers (403), so only LinkedIn is scraped here.
+    for name, fn in (("LinkedIn", linkedin),):
         last = attempted.get(name)
         due = not last or now - datetime.fromisoformat(last) >= INTERVAL
         if due:
