@@ -158,11 +158,79 @@ def wuzzuf():
     return out
 
 
+# ---------- Telegram public channels (t.me/s/<channel>) ----------
+TELEGRAM = CFG.get("telegram", ["SWQJobsEG", "OPENVACANCIES2022", "TechJobs0", "Turky2024"])
+UNSPECIFIED = "البلد غير مذكور"
+
+TG_KW = re.compile(
+    r"\b(qa|q\.a|sdet|tester|testers|testing|quality assurance|quality engineer|test engineer|"
+    r"test automation|automation engineer)\b|اختبار البرمجيات|ضمان الجودة|تستر",
+    re.I,
+)
+OTHER_COUNTRY = re.compile(
+    r"\b(saudi|ksa|riyadh|jeddah|dammam|dubai|abu dhabi|uae|emirates|sharjah|kuwait|qatar|doha|"
+    r"bahrain|oman|muscat|jordan|amman|lebanon|turkey|turkiye|istanbul|germany|berlin|uk|london|"
+    r"usa|united states|canada|india|pakistan|netherlands|poland|spain)\b|"
+    r"السعودية|الرياض|جدة|الدمام|دبي|الإمارات|أبوظبي|الكويت|قطر|الدوحة|البحرين|مسقط|الأردن|لبنان|تركيا|اسطنبول|ألمانيا",
+    re.I,
+)
+
+
+def parse_telegram(page, channel):
+    out = []
+    for blk in page.split("tgme_widget_message_wrap")[1:]:
+        post = re.search(r'data-post="([^"]+)"', blk)
+        body = re.search(r"tgme_widget_message_text[^>]*>(.*?)</div>", blk, re.S)
+        if not (post and body):
+            continue
+        raw = body.group(1)
+        text = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<br\s*/?>", "\n", raw)))
+        if not TG_KW.search(text):
+            continue
+        if EGYPT.search(text):
+            loc, remote = "Egypt", False
+        elif REMOTE.search(text):
+            loc, remote = "Remote", True
+        elif OTHER_COUNTRY.search(text):
+            continue
+        else:
+            loc, remote = UNSPECIFIED, False
+        lines = [re.sub(r"\s+", " ", l).strip() for l in text.split("\n")]
+        title = next((l for l in lines if l), "Job post")[:120]
+        links = [h for h in re.findall(r'href="(https?://[^"]+)"', raw)
+                 if not re.search(r"(^|\.)t\.me/|telegram\.me/", h)]
+        d = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
+        url = "https://t.me/" + post.group(1)
+        j = mk(title, "@" + channel, loc, url, d.group(1) if d else "", "Telegram",
+               remote=remote, apply_url=html.unescape(links[0]) if links else None)
+        j["unspecified"] = loc == UNSPECIFIED
+        out.append(j)
+    return out
+
+
+def telegram():
+    out = []
+    for ch in TELEGRAM:
+        try:
+            page = get_text(f"https://t.me/s/{ch}")
+        except Exception as e:
+            print("telegram", ch, "failed:", e)
+            continue
+        if "tgme_widget_message_wrap" not in page:
+            print("telegram", ch, "has no public web preview, skipped")
+            continue
+        posts = parse_telegram(page, ch)
+        print("telegram", ch, "matching posts:", len(posts))
+        out += posts
+        time.sleep(1.5)
+    return out
+
+
 # ---------- main ----------
 def allowed(j):
-    """Egypt: any job. Outside Egypt: remote only."""
+    """Egypt: any job. Outside Egypt: remote only. Telegram posts with no country stay, labelled."""
     loc = j.get("location") or ""
-    return bool(j.get("remote") or EGYPT.search(loc) or REMOTE.search(loc))
+    return bool(j.get("remote") or j.get("unspecified") or EGYPT.search(loc) or REMOTE.search(loc))
 
 
 def main():
@@ -190,7 +258,7 @@ def main():
 
     attempted = meta.setdefault("attempted", {})
     # Wuzzuf blocks GitHub's servers (403), so only LinkedIn is scraped here.
-    for name, fn in (("LinkedIn", linkedin),):
+    for name, fn in (("LinkedIn", linkedin), ("Telegram", telegram)):
         last = attempted.get(name)
         due = not last or now - datetime.fromisoformat(last) >= INTERVAL
         if due:
@@ -209,7 +277,8 @@ def main():
     jobs, seen = [], set()
     for j in found:
         title = (j.get("title") or "").lower()
-        if j["url"] in seen or not any(k in title for k in KW) or not allowed(j):
+        title_ok = j["source"] == "Telegram" or any(k in title for k in KW)
+        if j["url"] in seen or not title_ok or not allowed(j):
             continue
         seen.add(j["url"])
         j["first_seen"] = old.get(j["url"], {}).get("first_seen", now.isoformat())

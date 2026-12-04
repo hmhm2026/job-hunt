@@ -47,7 +47,8 @@ const TABS = [
   {id:"all", label:"الكل",                  f: j => true},
   {id:"li",  label:"LinkedIn (آخر 24 ساعة)", f: j => j.source === "LinkedIn" && isNew(j)},
   {id:"rem", label:"مواقع Remote",          f: j => ["Remotive","RemoteOK","Arbeitnow"].includes(j.source)},
-  {id:"co",  label:"صفحات الشركات",         f: j => ["Greenhouse","Lever"].includes(j.source)}
+  {id:"co",  label:"صفحات الشركات",         f: j => ["Greenhouse","Lever"].includes(j.source)},
+  {id:"tg",  label:"Telegram",              f: j => j.source === "Telegram"}
 ];
 let JOBS = [], TAB = "all";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
