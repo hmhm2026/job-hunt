@@ -1,13 +1,28 @@
 {
- "updated": "2026-12-06T17:29:39.948173+00:00",
+ "updated": "2026-12-06T23:36:30.481123+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-06T17:29:39.948173+00:00",
+   "LinkedIn": "2026-12-06T23:36:30.481123+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-06T17:29:39.948173+00:00"
+   "Telegram": "2026-12-06T23:36:30.481123+00:00"
   }
  },
  "jobs": [
+  {
+   "title": "Test Engineer - Network and Protocols (Python)",
+   "company": "EgyBell_Facility_Management_Solutions",
+   "location": "Cairo, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/test-engineer-network-and-protocols-python-at-egybell-facility-management-solutions-4479825899",
+   "apply_url": "https://eg.linkedin.com/jobs/view/test-engineer-network-and-protocols-python-at-egybell-facility-management-solutions-4479825899",
+   "date": "2026-12-06",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-06T23:36:30.481123+00:00",
+   "posted": "2026-12-06T23:36:30.481123+00:00",
+   "closed": false,
+   "description": "EgyBell is hiring a Test Engineer for a multinational telecommunications company.\nThis role requires a strong background in network protocol testing, packet-level analysis, and Python-based test automation framework development . The ideal candidate will have hands-on experience testing network traffic, validate protocol behavior, and build automated test frameworks for functional, regression, and performance testing.\nKey requirements include Python test automation framework development, Wireshark/tcpreplay, Napatech or comparable SmartNIC hardware, Bamboo, Docker, Ansible/Terraform, and C/C++ codebase understanding. Experience with telecom/network protocols is also relevant.\nWhat you will need:\nAdvanced Python scripting - building and maintaining test automation frameworks (not just writing scripts): reusable test libraries, fixtures, and CI-integrated suites.\nAbility to design automated test frameworks that validate protocol behavior, packet-processing pipelines, and service/API boundaries end-to-end.\nExperience with traffic generation/replay tools (e.g. tcpreplay ) and packet capture/analysis tools ( Wireshark ) for functional and regression testing of protocol state machines.\nLoad and performance testing experience - benchmarking throughput/latency under sustained traffic.\nExperience with Napatech (or comparable SmartNIC) capture hardware for generating and validating high-speed test traffic.\nCI/CD experience with Atlassian Bamboo - integrating automated suites into build pipelines, triggering/monitoring runs, reporting results.\nDocker container experience - standing up and debugging test environments inside containers.\nInfrastructure-as-code exposure ( Ansible/Terraform ) - provisioning repeatable RHEL test environments.\nTest case design and defect tracking (Jira) - clear, reproducible bug reports and maintained regression suites.\nAbility to translate technical specifications and requirements into test plans that catch edge cases before release.\nUses AI assista",
+   "checked": "2026-12-06T23:36:30.481123+00:00"
+  },
   {
    "title": "Quality Assurance Engineer",
    "company": "SamTech ME Group",
@@ -17,11 +32,11 @@
    "date": "2026-12-06",
    "source": "LinkedIn",
    "remote": false,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00",
    "closed": false,
+   "checked": "2026-12-06T17:29:39.948173+00:00",
    "description": "Job Description\nWe are looking for a Quality Assurance Engineer to ensure the quality of our systems. You will be responsible for developing and executing tests to identify issues and improve product quality.\nResponsibilities\nDevelop and execute test plans, test cases, and test scripts.\nPerform functional, regression, and performance testing.\nCollaborate with developers to resolve defects and ensure quality.\nIdentify, document, track bugs and issues. Or developing and executing tests to identify issues.\nAutomate testing processes where possible.\nEnsure compliance with industry standards and best practices.\nRequirements\nBachelor’s degree in Computer Science, Engineering, or related field.\n3+ years of experience in software quality assurance.\nStrong knowledge of software QA methodologies, tools, and processes.\nExperience with automated testing tools.\nProficiency in writing clear and concise test cases and bug reports.\nExcellent attention to detail.\nStrong communication and collaboration skills.",
-   "checked": "2026-12-06T17:29:39.948173+00:00"
+   "first_seen": "2026-12-06T17:29:39.948173+00:00",
+   "posted": "2026-12-06T17:29:39.948173+00:00"
   },
   {
    "title": "Network Protocol Test Engineer",
@@ -48,66 +63,6 @@
    "posted": "2026-12-06T17:29:39.948173+00:00"
   },
   {
-   "title": "Automation Engineer, Reliability Maintenance Engineering",
-   "company": "Amazon",
-   "location": "Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/automation-engineer-reliability-maintenance-engineering-at-amazon-4455904388",
-   "apply_url": "https://eg.linkedin.com/jobs/view/automation-engineer-reliability-maintenance-engineering-at-amazon-4455904388",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00"
-  },
-  {
-   "title": "Lead, Software Development Engineer in Test (SDET)",
-   "company": "StarHub",
-   "location": "Singapore, Singapore",
-   "url": "https://sg.linkedin.com/jobs/view/lead-software-development-engineer-in-test-sdet-at-starhub-4429236937",
-   "apply_url": "https://sg.linkedin.com/jobs/view/lead-software-development-engineer-in-test-sdet-at-starhub-4429236937",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00"
-  },
-  {
-   "title": "Senior Qa Engineer - Europe",
-   "company": "Storyblok",
-   "location": "Lisbon, Lisbon, Portugal",
-   "url": "https://pt.linkedin.com/jobs/view/senior-qa-engineer-europe-at-storyblok-4498966769",
-   "apply_url": "https://pt.linkedin.com/jobs/view/senior-qa-engineer-europe-at-storyblok-4498966769",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00"
-  },
-  {
-   "title": "QA Automation Developer",
-   "company": "Thales",
-   "location": "Vancouver, British Columbia, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/qa-automation-developer-at-thales-4438674559",
-   "apply_url": "https://ca.linkedin.com/jobs/view/qa-automation-developer-at-thales-4438674559",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00"
-  },
-  {
-   "title": "Test Automation Engineer",
-   "company": "Inetum",
-   "location": "Lisboa, Lisbon, Portugal",
-   "url": "https://pt.linkedin.com/jobs/view/test-automation-engineer-at-inetum-4447042945",
-   "apply_url": "https://pt.linkedin.com/jobs/view/test-automation-engineer-at-inetum-4447042945",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00"
-  },
-  {
    "title": "Principal Test Engineer",
    "company": "VertiGIS Group",
    "location": "Homeoffice",
@@ -118,54 +73,6 @@
    "remote": true,
    "first_seen": "2026-12-06T17:29:39.948173+00:00",
    "posted": "2026-12-06T15:31:12+00:00"
-  },
-  {
-   "title": "Quality Assurance Automation Engineer",
-   "company": "eJangar, Inc.",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://au.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-ejangar-inc-4498961453",
-   "apply_url": "https://au.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-ejangar-inc-4498961453",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T08:48:19.007009+00:00",
-   "posted": "2026-12-06T08:48:19.007009+00:00"
-  },
-  {
-   "title": "Software Test Engineer",
-   "company": "eJangar, Inc.",
-   "location": "Sydney, New South Wales, Australia",
-   "url": "https://au.linkedin.com/jobs/view/software-test-engineer-at-ejangar-inc-4498968180",
-   "apply_url": "https://au.linkedin.com/jobs/view/software-test-engineer-at-ejangar-inc-4498968180",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T08:48:19.007009+00:00",
-   "posted": "2026-12-06T08:48:19.007009+00:00"
-  },
-  {
-   "title": "QA Automation Lead",
-   "company": "Cognizant",
-   "location": "Mangum, NC",
-   "url": "https://www.linkedin.com/jobs/view/qa-automation-lead-at-cognizant-4489861351",
-   "apply_url": "https://www.linkedin.com/jobs/view/qa-automation-lead-at-cognizant-4489861351",
-   "date": "2026-12-05",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T08:48:19.007009+00:00",
-   "posted": "2026-12-05T23:59:00+00:00"
-  },
-  {
-   "title": "Senior QA Test Automation Engineer (Java / Selenium)",
-   "company": "Braineesys",
-   "location": "Luxembourg, Luxembourg",
-   "url": "https://lu.linkedin.com/jobs/view/senior-qa-test-automation-engineer-java-selenium-at-braineesys-4496167823",
-   "apply_url": "https://lu.linkedin.com/jobs/view/senior-qa-test-automation-engineer-java-selenium-at-braineesys-4496167823",
-   "date": "2026-12-05",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-05T23:59:00+00:00"
   },
   {
    "title": "QA Lead, AI Quality Engineering",
@@ -219,20 +126,6 @@
    "description": "We are hiring a Software Tester (Automation/Manual) to design and run usability tests.\nExperience in automation Testing is a must.\nLocation: Heliopolis, Cairo\nEmployment Type: Full-Time\nWork Mode: On-Site\nIf you are interested, please fill out the application below\nhttps://lnkd.in/eDY-5pJe",
    "first_seen": "2026-12-04T12:54:54.671574+00:00",
    "posted": "2026-11-30T07:05:19+00:00"
-  },
-  {
-   "title": "• Ability to support requirements gathering, documentation, configuration, and testing",
-   "company": "@OPENVACANCIES2022",
-   "location": "Egypt",
-   "url": "https://t.me/OPENVACANCIES2022/5613",
-   "apply_url": "https://lnkd.in/e45h5bmv",
-   "date": "2026-11-29T19:50:17+00:00",
-   "source": "Telegram",
-   "remote": false,
-   "unspecified": false,
-   "description": "We’re Hiring: Junior Oracle Fusion Roles\nReady to kick-start your career in Oracle Fusion ? This could be your first big move.\nAt egabi Solutions, we’re growing our Oracle Delivery team and looking for passionate junior talent ready to learn, grow, and make an impact on real implementation and support projects.\n💼 Open Positions:\n• Oracle Financial Functional Consultant\n• Oracle HCM Functional Consultant\n• Oracle SCM Functional Consultant\n• Oracle Technical Developer\n🔍 What We’re Looking For:\n• 0–3 years of experience (internships, academic projects, or Oracle Fusion training are considered)\n• Bachelor’s degree in a relevant field\n• Foundational knowledge of the relevant business area (Finance, HR, or Supply Chain), or SQL, APIs, and programming for the technical role\n• Ability to support requirements gathering, documentation, configuration, and testing\n• Strong Excel and clear written communication skills\n• Good command of English (written and spoken)\n• Oracle Cloud certification or formal Oracle Fusion training is a plus\n📍 Location: Sheraton, Cairo, Egypt\n🕒 Employment Type: Full-time\n✈️ Travel: Willingness to travel based on project needs\n📩 Apply here: https://lnkd.in/e45h5bmv",
-   "first_seen": "2026-12-04T12:54:54.671574+00:00",
-   "posted": "2026-11-29T19:50:17+00:00"
   },
   {
    "title": "We’re Hiring | Senior QA Engineer (Tester)",
