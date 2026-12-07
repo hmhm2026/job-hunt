@@ -1,13 +1,25 @@
 {
- "updated": "2026-12-06T23:36:30.481123+00:00",
+ "updated": "2026-12-07T04:35:42.989086+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-06T23:36:30.481123+00:00",
+   "LinkedIn": "2026-12-07T04:35:42.989086+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-06T23:36:30.481123+00:00"
+   "Telegram": "2026-12-07T04:35:42.989086+00:00"
   }
  },
  "jobs": [
+  {
+   "title": "Quality Assurance Officer",
+   "company": "Hikma Pharmaceuticals",
+   "location": "El Sadat City, Al Minufiyah, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/quality-assurance-officer-at-hikma-pharmaceuticals-4496421486",
+   "apply_url": "https://eg.linkedin.com/jobs/view/quality-assurance-officer-at-hikma-pharmaceuticals-4496421486",
+   "date": "2026-12-07",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-07T04:35:42.989086+00:00",
+   "posted": "2026-12-07T04:35:42.989086+00:00"
+  },
   {
    "title": "Test Engineer - Network and Protocols (Python)",
    "company": "EgyBell_Facility_Management_Solutions",
@@ -17,26 +29,11 @@
    "date": "2026-12-06",
    "source": "LinkedIn",
    "remote": false,
-   "first_seen": "2026-12-06T23:36:30.481123+00:00",
-   "posted": "2026-12-06T23:36:30.481123+00:00",
    "closed": false,
+   "checked": "2026-12-06T23:36:30.481123+00:00",
    "description": "EgyBell is hiring a Test Engineer for a multinational telecommunications company.\nThis role requires a strong background in network protocol testing, packet-level analysis, and Python-based test automation framework development . The ideal candidate will have hands-on experience testing network traffic, validate protocol behavior, and build automated test frameworks for functional, regression, and performance testing.\nKey requirements include Python test automation framework development, Wireshark/tcpreplay, Napatech or comparable SmartNIC hardware, Bamboo, Docker, Ansible/Terraform, and C/C++ codebase understanding. Experience with telecom/network protocols is also relevant.\nWhat you will need:\nAdvanced Python scripting - building and maintaining test automation frameworks (not just writing scripts): reusable test libraries, fixtures, and CI-integrated suites.\nAbility to design automated test frameworks that validate protocol behavior, packet-processing pipelines, and service/API boundaries end-to-end.\nExperience with traffic generation/replay tools (e.g. tcpreplay ) and packet capture/analysis tools ( Wireshark ) for functional and regression testing of protocol state machines.\nLoad and performance testing experience - benchmarking throughput/latency under sustained traffic.\nExperience with Napatech (or comparable SmartNIC) capture hardware for generating and validating high-speed test traffic.\nCI/CD experience with Atlassian Bamboo - integrating automated suites into build pipelines, triggering/monitoring runs, reporting results.\nDocker container experience - standing up and debugging test environments inside containers.\nInfrastructure-as-code exposure ( Ansible/Terraform ) - provisioning repeatable RHEL test environments.\nTest case design and defect tracking (Jira) - clear, reproducible bug reports and maintained regression suites.\nAbility to translate technical specifications and requirements into test plans that catch edge cases before release.\nUses AI assista",
-   "checked": "2026-12-06T23:36:30.481123+00:00"
-  },
-  {
-   "title": "Quality Assurance Engineer",
-   "company": "SamTech ME Group",
-   "location": "New Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/quality-assurance-engineer-at-samtech-me-group-4498964969",
-   "apply_url": "https://eg.linkedin.com/jobs/view/quality-assurance-engineer-at-samtech-me-group-4498964969",
-   "date": "2026-12-06",
-   "source": "LinkedIn",
-   "remote": false,
-   "closed": false,
-   "checked": "2026-12-06T17:29:39.948173+00:00",
-   "description": "Job Description\nWe are looking for a Quality Assurance Engineer to ensure the quality of our systems. You will be responsible for developing and executing tests to identify issues and improve product quality.\nResponsibilities\nDevelop and execute test plans, test cases, and test scripts.\nPerform functional, regression, and performance testing.\nCollaborate with developers to resolve defects and ensure quality.\nIdentify, document, track bugs and issues. Or developing and executing tests to identify issues.\nAutomate testing processes where possible.\nEnsure compliance with industry standards and best practices.\nRequirements\nBachelor’s degree in Computer Science, Engineering, or related field.\n3+ years of experience in software quality assurance.\nStrong knowledge of software QA methodologies, tools, and processes.\nExperience with automated testing tools.\nProficiency in writing clear and concise test cases and bug reports.\nExcellent attention to detail.\nStrong communication and collaboration skills.",
-   "first_seen": "2026-12-06T17:29:39.948173+00:00",
-   "posted": "2026-12-06T17:29:39.948173+00:00"
+   "first_seen": "2026-12-06T23:36:30.481123+00:00",
+   "posted": "2026-12-06T23:36:30.481123+00:00"
   },
   {
    "title": "Network Protocol Test Engineer",
