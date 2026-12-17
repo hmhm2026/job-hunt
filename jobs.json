@@ -1,13 +1,73 @@
 {
- "updated": "2026-12-17T02:45:42.378247+00:00",
+ "updated": "2026-12-17T08:56:19.488800+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-17T02:45:42.378247+00:00",
+   "LinkedIn": "2026-12-17T08:56:19.488800+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-17T02:45:42.378247+00:00"
+   "Telegram": "2026-12-17T08:56:19.488800+00:00"
   }
  },
  "jobs": [
+  {
+   "title": "Quality Engineer",
+   "company": "DEALS Group",
+   "location": "10th of Ramadan, Sharkia, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/quality-engineer-at-deals-group-4503454169",
+   "apply_url": "https://eg.linkedin.com/jobs/view/quality-engineer-at-deals-group-4503454169",
+   "date": "2026-12-17",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-17T08:56:19.488800+00:00"
+  },
+  {
+   "title": "Full- time Software Testing & QA Automation Trainer",
+   "company": "AMIT Learning",
+   "location": "Qesm El Maadi, Cairo, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/full-time-software-testing-qa-automation-trainer-at-amit-learning-4503448665",
+   "apply_url": "https://eg.linkedin.com/jobs/view/full-time-software-testing-qa-automation-trainer-at-amit-learning-4503448665",
+   "date": "2026-12-17",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-17T08:56:19.488800+00:00"
+  },
+  {
+   "title": "Software Testing Analyst",
+   "company": "Alignerr",
+   "location": "Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/software-testing-analyst-at-alignerr-4503415665",
+   "apply_url": "https://eg.linkedin.com/jobs/view/software-testing-analyst-at-alignerr-4503415665",
+   "date": "2026-12-17",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-17T08:56:19.488800+00:00"
+  },
+  {
+   "title": "AI Chatbot Tester",
+   "company": "Alignerr",
+   "location": "Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/ai-chatbot-tester-at-alignerr-4503408920",
+   "apply_url": "https://eg.linkedin.com/jobs/view/ai-chatbot-tester-at-alignerr-4503408920",
+   "date": "2026-12-17",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-17T08:56:19.488800+00:00"
+  },
+  {
+   "title": "Detection & Security Automation Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "location": "Homeoffice",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
+   "date": "2026-12-17T03:31:32+00:00",
+   "source": "Arbeitnow",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-17T03:31:32+00:00"
+  },
   {
    "title": "Sr. Test Engineer - Network and Protocols(Python)",
    "company": "EgyBell_Facility_Management_Solutions",
@@ -18,6 +78,150 @@
    "source": "LinkedIn",
    "remote": false,
    "first_seen": "2026-12-17T02:45:42.378247+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Sr. Automation QA Engineer",
+   "company": "Thomson Reuters",
+   "location": "McLean, VA",
+   "url": "https://www.linkedin.com/jobs/view/sr-automation-qa-engineer-at-thomson-reuters-4494392420",
+   "apply_url": "https://www.linkedin.com/jobs/view/sr-automation-qa-engineer-at-thomson-reuters-4494392420",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Software QA Engineer 2",
+   "company": "Sony Interactive Entertainment",
+   "location": "San Mateo, CA",
+   "url": "https://www.linkedin.com/jobs/view/software-qa-engineer-2-at-sony-interactive-entertainment-4484618487",
+   "apply_url": "https://www.linkedin.com/jobs/view/software-qa-engineer-2-at-sony-interactive-entertainment-4484618487",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Senior QA Automation Engineer (Playwright) – Manchester",
+   "company": "Adria Solutions Ltd",
+   "location": "Manchester Area, United Kingdom",
+   "url": "https://uk.linkedin.com/jobs/view/senior-qa-automation-engineer-playwright-%E2%80%93-manchester-at-adria-solutions-ltd-4494548867",
+   "apply_url": "https://uk.linkedin.com/jobs/view/senior-qa-automation-engineer-playwright-%E2%80%93-manchester-at-adria-solutions-ltd-4494548867",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "QA Automation Engineer",
+   "company": "Continia Software",
+   "location": "Aalborg, North Denmark Region, Denmark",
+   "url": "https://dk.linkedin.com/jobs/view/qa-automation-engineer-at-continia-software-4492423289",
+   "apply_url": "https://dk.linkedin.com/jobs/view/qa-automation-engineer-at-continia-software-4492423289",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Test Automation Engineer (SDET) - Python/Java",
+   "company": "Nasdaq",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://au.linkedin.com/jobs/view/test-automation-engineer-sdet-python-java-at-nasdaq-4502129535",
+   "apply_url": "https://au.linkedin.com/jobs/view/test-automation-engineer-sdet-python-java-at-nasdaq-4502129535",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "コマーステクノロジー品質保証：日英バイリンガルテスト自動化エンジニア（CCQA）",
+   "company": "Rakuten",
+   "location": "Tokyo, Japan",
+   "url": "https://jp.linkedin.com/jobs/view/%E3%82%B3%E3%83%9E%E3%83%BC%E3%82%B9%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%EF%BC%9A%E6%97%A5%E8%8B%B1%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%86%E3%82%B9%E3%83%88%E8%87%AA%E5%8B%95%E5%8C%96%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88ccqa%EF%BC%89-at-rakuten-4414739665",
+   "apply_url": "https://jp.linkedin.com/jobs/view/%E3%82%B3%E3%83%9E%E3%83%BC%E3%82%B9%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E5%93%81%E8%B3%AA%E4%BF%9D%E8%A8%BC%EF%BC%9A%E6%97%A5%E8%8B%B1%E3%83%90%E3%82%A4%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%AB%E3%83%86%E3%82%B9%E3%83%88%E8%87%AA%E5%8B%95%E5%8C%96%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%EF%BC%88ccqa%EF%BC%89-at-rakuten-4414739665",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Senior Automation Engineer",
+   "company": "Synchro",
+   "location": "Birmingham, England, United Kingdom",
+   "url": "https://uk.linkedin.com/jobs/view/senior-automation-engineer-at-synchro-4501139815",
+   "apply_url": "https://uk.linkedin.com/jobs/view/senior-automation-engineer-at-synchro-4501139815",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "SDET",
+   "company": "Sparksoft Corporation",
+   "location": "Columbia, MD",
+   "url": "https://www.linkedin.com/jobs/view/sdet-at-sparksoft-corporation-4503259766",
+   "apply_url": "https://www.linkedin.com/jobs/view/sdet-at-sparksoft-corporation-4503259766",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Sr SDET - Payment & Trade",
+   "company": "Enterprise Solutions Inc.",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://ca.linkedin.com/jobs/view/sr-sdet-payment-trade-at-enterprise-solutions-inc-4499763417",
+   "apply_url": "https://ca.linkedin.com/jobs/view/sr-sdet-payment-trade-at-enterprise-solutions-inc-4499763417",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Quality Assurance Engineer - Test Automation",
+   "company": "Transaction Network Services (TNS)",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-test-automation-at-transaction-network-services-tns-4411190854",
+   "apply_url": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-test-automation-at-transaction-network-services-tns-4411190854",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Senior Test Automation Engineer",
+   "company": "DCG",
+   "location": "Gdańsk, Pomorskie, Poland",
+   "url": "https://pl.linkedin.com/jobs/view/senior-test-automation-engineer-at-dcg-4503214080",
+   "apply_url": "https://pl.linkedin.com/jobs/view/senior-test-automation-engineer-at-dcg-4503214080",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
+   "posted": "2026-12-16T23:59:00+00:00"
+  },
+  {
+   "title": "Quality Assurance Automation Engineer",
+   "company": "UBS",
+   "location": "Doha, Doha, Qatar",
+   "url": "https://qa.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-ubs-4502155765",
+   "apply_url": "https://qa.linkedin.com/jobs/view/quality-assurance-automation-engineer-at-ubs-4502155765",
+   "date": "2026-12-16",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2026-12-17T08:56:19.488800+00:00",
    "posted": "2026-12-16T23:59:00+00:00"
   },
   {
@@ -58,18 +262,6 @@
    "remote": false,
    "first_seen": "2026-12-16T22:34:24.317352+00:00",
    "posted": "2026-12-16T22:34:24.317352+00:00"
-  },
-  {
-   "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
-   "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-   "location": "Berlin",
-   "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-   "date": "2026-12-16T16:30:54+00:00",
-   "source": "Arbeitnow",
-   "remote": true,
-   "first_seen": "2026-12-16T22:34:24.317352+00:00",
-   "posted": "2026-12-16T16:30:54+00:00"
   },
   {
    "title": "Temenos Functional Test Engineer",
@@ -204,20 +396,6 @@
    "email": "lama.ashraf@flairstech.com",
    "first_seen": "2026-12-13T23:34:58.911140+00:00",
    "posted": "2026-12-13T13:13:58+00:00"
-  },
-  {
-   "title": "Experience with testing, evaluation, deployment, and monitoring of AI applications.",
-   "company": "@OPENVACANCIES2022",
-   "location": "Remote",
-   "url": "https://t.me/OPENVACANCIES2022/5668",
-   "apply_url": "https://forms.gle/85ceKSg3WXzbP3XKA",
-   "date": "2026-12-12T17:53:56+00:00",
-   "source": "Telegram",
-   "remote": true,
-   "unspecified": false,
-   "description": "We're Hiring | Agentic AI Engineer\nRemote – Full-Time\nRequired Qualifications\nBachelor's degree in Computer Science, Software Engineering, Artificial Intelligence, or a related field (or equivalent practical experience).\nStrong professional experience with Python.\nHands-on experience developing AI Agents and LLM-based applications.\nPractical experience with LangChain and LangGraph.\nExperience building Multi-Agent Systems and RAG applications.\nSolid understanding of LLMs, embeddings, Vector Databases, APIs, and tool calling.\nExperience with testing, evaluation, deployment, and monitoring of AI applications.\nAbility to troubleshoot and optimize AI systems in production environments.\nMandatory Certification – LCAE\nThe official LangChain Certified Agent Engineer (LCAE) certification is a STRICT and MANDATORY requirement for this position.\nHow to Apply\nIf you meet all the requirements, especially the mandatory official LCAE certification, please complete the initial screening form below:\nApplication & Screening Form:\nhttps://forms.gle/85ceKSg3WXzbP3XKA",
-   "first_seen": "2026-12-12T19:04:19.243350+00:00",
-   "posted": "2026-12-12T17:53:56+00:00"
   },
   {
    "title": "Yassir is hiring QA Manager [10+ YOE]",
