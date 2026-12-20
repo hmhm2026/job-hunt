@@ -1,52 +1,13 @@
 {
- "updated": "2026-12-19T21:39:31.013118+00:00",
+ "updated": "2026-12-20T00:01:22.354399+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-19T21:39:31.013118+00:00",
+   "LinkedIn": "2026-12-20T00:01:22.354399+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-19T21:39:31.013118+00:00"
+   "Telegram": "2026-12-20T00:01:22.354399+00:00"
   }
  },
  "jobs": [
-  {
-   "title": "Functional Tester",
-   "company": "PLATO",
-   "location": "Ottawa, Ontario, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/functional-tester-at-plato-4503305956",
-   "apply_url": "https://ca.linkedin.com/jobs/view/functional-tester-at-plato-4503305956",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T21:39:31.013118+00:00",
-   "posted": "2026-12-19T21:39:31.013118+00:00",
-   "closed": false,
-   "description": "We are seeking an experienced Functional Tester to join our team in support of a large-scale social services transformation initiative. In this role, you will work within a cross-functional Agile Scrum team to deliver high-quality product features and ensure solutions meet business requirements, functional expectations, and client needs.\nKey Responsibilities\nCollaborate within a cross-functional Agile Scrum team to support the delivery of product features for a social services transformation initiative.\nDevelop, maintain, and execute comprehensive product test plans to validate functionality and ensure alignment with business requirements.\nLeverage test automation frameworks and tools to develop and automate test scripts for ongoing and repeatable test execution.\nSupport the completion of project deliverables and actively contribute to client workshops, demonstrations, and working sessions.\nWork closely with client resources and business stakeholders to understand requirements, clarify expectations, and drive solution acceptance.\nCollaborate with the Project Testing Centre of Excellence and Test Automation Pod to promote test reusability, strengthen automation practices, and accelerate delivery.\nUse Azure DevOps as the project work management platform to plan and track testing activities, execute test cases, document results, and identify and report defects.\nPartner with designers and developers to understand product design, develop traceable test plans, validate functionality, and support defect triage and resolution.\nIdentify, document, and communicate defects, ensuring issues are clearly described, prioritized, and tracked through resolution.\nPerform end-to-end functional testing to validate business processes, system integrations, data flows, and overall solution quality.\nQualifications and Experience\nThe ideal candidate will possess the following qualifications and experience:\nGovernment Security Clearance: Must hold a valid and current Government of Canada Rel",
-   "checked": "2026-12-19T21:39:31.013118+00:00"
-  },
-  {
-   "title": "Systems Test Engineer - Level 5",
-   "company": "Northrop Grumman",
-   "location": "Aurora, CO",
-   "url": "https://www.linkedin.com/jobs/view/systems-test-engineer-level-5-at-northrop-grumman-4504331066",
-   "apply_url": "https://www.linkedin.com/jobs/view/systems-test-engineer-level-5-at-northrop-grumman-4504331066",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T21:39:31.013118+00:00",
-   "posted": "2026-12-19T21:39:31.013118+00:00"
-  },
-  {
-   "title": "Software Test Engineer",
-   "company": "CACI International Inc",
-   "location": "Chantilly, VA",
-   "url": "https://www.linkedin.com/jobs/view/software-test-engineer-at-caci-international-inc-4502586265",
-   "apply_url": "https://www.linkedin.com/jobs/view/software-test-engineer-at-caci-international-inc-4502586265",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T21:39:31.013118+00:00",
-   "posted": "2026-12-19T21:39:31.013118+00:00"
-  },
   {
    "title": "IT Testing Engineer II",
    "company": "Conduent",
@@ -57,7 +18,11 @@
    "source": "LinkedIn",
    "remote": true,
    "first_seen": "2026-12-19T21:39:31.013118+00:00",
-   "posted": "2026-12-19T21:39:31.013118+00:00"
+   "posted": "2026-12-19T21:39:31.013118+00:00",
+   "closed": false,
+   "description": "Through our dedicated associates, Conduent delivers mission-critical services and solutions on behalf of Fortune 100 companies and over 500 governments - creating exceptional outcomes for our clients and the millions of people who count on them. You have an opportunity to personally thrive, make a difference and be part of a culture where individuality is noticed and valued every day.\nJD for Manual QA Tester (C06)– US Healthcare - Web application testing\nExperience: 3-8 Years\nLocation: Hyderabad / Remote / Hybrid\nEmployment Type: Full-Time\nJob Summary\nWe are seeking a skilled Manual QA Tester with experience in US Healthcare applications and web-based testing . The ideal candidate will be responsible for requirement analysis, test case design, test execution, defect tracking, and ensuring high-quality software releases in an Agile environment.\nKey Responsibilities\nAnalyze business requirements, user stories, and acceptance criteria.\nCreate and execute test cases for Functional, Integration, Regression, Smoke, and UAT testing.\nIdentify, document, and track defects using Azure DevOps or Jira.\nPerform end-to-end testing of web applications and healthcare workflows.\nValidate data using SQL queries and backend database testing.\nCollaborate with Business Analysts, Developers, and Product Owners.\nRequired Skills\n3+ years of Manual Testing experience with SDLC, STLC, and Agile methodologies\nExperience in US Healthcare domain is required.\nKnowledge of Claims, Provider, Member, Eligibility, Benefits, Authorizations and Finance module.\nEDI Transactions (837, 835, 834, 270/271 and 276/277)\nStrong SQL knowledge for data validation.\nStrong experience in Web Application Testing.\nHands-on experience with Azure DevOps or Jira.\nExcellent analytical, troubleshooting, and communication skills.\nGood-to-Have Skills\nAutomation testing experience (Selenium/TestNG/Katalon or similar frameworks).\nJava programming knowledge.\nAPI testing using Postman or similar tools.\nExperience with AI-assis",
+   "email": "FTADAAA@conduent.com",
+   "checked": "2026-12-20T00:01:22.354399+00:00"
   },
   {
    "title": "IT Testing Engineer I",
@@ -69,76 +34,11 @@
    "source": "LinkedIn",
    "remote": true,
    "first_seen": "2026-12-19T21:39:31.013118+00:00",
-   "posted": "2026-12-19T21:39:31.013118+00:00"
-  },
-  {
-   "title": "Automation Tester (card processing and payments)",
-   "company": "Cognizant",
-   "location": "Alpharetta, GA",
-   "url": "https://www.linkedin.com/jobs/view/automation-tester-card-processing-and-payments-at-cognizant-4486909506",
-   "apply_url": "https://www.linkedin.com/jobs/view/automation-tester-card-processing-and-payments-at-cognizant-4486909506",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
+   "posted": "2026-12-19T21:39:31.013118+00:00",
    "closed": false,
-   "checked": "2026-12-19T18:34:49.408947+00:00",
-   "description": "As a quality automation tester, you will make an impact by validating the quality and reliability of card processing and payments systems through hands-on functional, integration, regression, and end-to-end testing. You will be a valued member of the Software Engineering team and work collaboratively with developers, business analysts, testing teams, offshore team members, and Test leads.\nIn this role, you will\nDesign the test strategy and test plan, estimate and track testing efforts, and develop, review, and execute detailed test scenarios and test cases based on functional requirements and banking business workflows.\nCoordinate defect triage with developers, business analysts, and testing teams to investigate, prioritize, and resolve defects, and perform defect retesting, regression validation, and root cause investigation.\nSupport test data preparation, test environment validation, and troubleshooting of testing dependencies.\nCoordinate day-to-day testing activities across offshore team members, ensuring timely completion of assigned deliverables.\nWork closely with the Test Lead to communicate testing progress, defects, blockers, and quality risks, and provide test execution status, defect metrics, and regression results to support release readiness, along with test closure and status reports.\nWork model\nAt Cognizant, we strive to provide flexibility wherever possible. Based on this role's business requirements, this is a hybrid position requiring 3 days a week in a client or Cognizant office in Alpharetta, GA. Regardless of your working arrangement, we are here to support a healthy work-life balance through our various wellbeing programs.\nThe working arrangements for this role are accurate as of the date of posting. This may change based on the project you're engaged in, as well as business and client requirements. Rest assured; we will always be clear about role expectations.\nWhat You Need To Have To Be Considered\nStrong knowledge of card processing, payments,",
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "QUALITY ASSURANCE ENGINEER (M/W/D) – SOFTWARETESTING ENERGIEWIRTSCHAFT",
-   "company": "Wilken Software Group",
-   "location": "Greven, North Rhine-Westphalia, Germany",
-   "url": "https://de.linkedin.com/jobs/view/quality-assurance-engineer-m-w-d-%E2%80%93-softwaretesting-energiewirtschaft-at-wilken-software-group-4504198223",
-   "apply_url": "https://de.linkedin.com/jobs/view/quality-assurance-engineer-m-w-d-%E2%80%93-softwaretesting-energiewirtschaft-at-wilken-software-group-4504198223",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "closed": false,
-   "checked": "2026-12-19T18:34:49.408947+00:00",
-   "description": "DEINE MISSION BEI UNS\nBei Wilken testest du Software, die Stadtwerke täglich einsetzen. Gemeinsam mit deinem Team sorgst du dafür, dass Änderungen an unserer NTS.suite im Arbeitsalltag zuverlässig funktionieren. Du lernst das Produkt anhand konkreter Testfälle kennen und arbeitest eng mit Kollegen aus Entwicklung und Produkt zusammen. Weil wir unsere Qualitätssicherung gerade ausbauen, kannst du eigene Ideen einbringen und mitgestalten, wie wir KI beim Testen einsetzen.\nDas klingt nach einer Aufgabe für dich? Dann freuen wir uns auf deine Bewerbung – auch wenn du noch am Anfang deiner QA-Laufbahn stehst oder aus einem anderen Bereich kommst.\nQualitätssicherung: Gemeinsam mit deinem Team sicherst du die Qualität unserer Softwarelösung NTS.suite. Das bedeutet, dass du aktiv an der Erstellung von Software-Testfällen beteiligt bist. Du überprüfst sorgfältig die Testergebnisse auf fachlicher Ebene und stimmst dich eng mit dem Entwicklerteam ab, wenn Probleme auftreten\nSchnittstellenmanagement: Als Schnittstelle zwischen der Entwicklung und dem Kundensupport spielst du eine entscheidende Rolle. Du bist dafür verantwortlich, dass Probleme effektiv gelöst werden und alle Anforderungen erfüllt werden. Durch deine engagierte Arbeit trägst du dazu bei, dass die NTS.suite kontinuierlich verbessert wird und unseren Kunden eine zuverlässige und hochwertige Lösung bietet\nKundenkommunikation: Deine Aufgabe umfasst die Kommunikation mit unseren Kunden, insbesondere Stadtwerken, um die Testfälle fachlich abzustimmen und somit die größtmögliche Praxisrelevanz herzustellen\nKI-gestütztes Testing: Du gestaltest mit, wie wir KI bei der Erstellung von Testfällen einsetzen. Dazu formulierst du, was ein Testfall abdecken soll, und prüfst, ob die von der KI erstellten Vorschläge fachlich sinnvoll und vollständig sind\nDAS BRINGST DU MIT\nDu hast ein Studium mit mindestens einem Bachelorabschluss erfolgreich abgeschlossen, idealerweise in Informatik oder Wirtschaftsinformatik\nIdealerweise brings",
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "Quality Assurance Specialist",
-   "company": "Booz Allen Hamilton",
-   "location": "Saint Inigoes, MD",
-   "url": "https://www.linkedin.com/jobs/view/quality-assurance-specialist-at-booz-allen-hamilton-4495892275",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-assurance-specialist-at-booz-allen-hamilton-4495892275",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "Test Engineer",
-   "company": "Booz Allen Hamilton",
-   "location": "Annapolis Junction, MD",
-   "url": "https://www.linkedin.com/jobs/view/test-engineer-at-booz-allen-hamilton-4487776594",
-   "apply_url": "https://www.linkedin.com/jobs/view/test-engineer-at-booz-allen-hamilton-4487776594",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "Software Quality Engineer",
-   "company": "NCR Voyix",
-   "location": "Irving, TX",
-   "url": "https://www.linkedin.com/jobs/view/software-quality-engineer-at-ncr-voyix-4469791256",
-   "apply_url": "https://www.linkedin.com/jobs/view/software-quality-engineer-at-ncr-voyix-4469791256",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "closed": false,
-   "checked": "2026-12-19T18:34:49.408947+00:00",
-   "description": "About NCR VOYIX\nNCR Voyix Corporation (NYSE: VYX) is a global platform-powered leader in unified commerce for shopping and dining. Combining a flexible, intelligent platform with end-to-end payments capabilities and services developed through its deep industry experience, NCR Voyix empowers retailers and restaurants to accelerate new possibilities for their operations, experiences and business outcomes. NCR Voyix is headquartered in Atlanta, Georgia, and serves customers in more than 35 countries worldwide.\nJob Summary:\nWe are seeking a results driven Software Quality Engineer with 5+ years of experience in software quality assurance, preferably within the retail industry. The ideal candidate will lead end-to-end quality engineering efforts, including manual and automated testing, API and database validation, defect management, and test strategy execution across enterprise and distributed applications. Working on-site in Irving, TX, this role will collaborate closely with vendors, customers, project managers, program managers, developers, DevOps teams, and QE leadership to ensure the delivery of high-quality software solutions.\nJob Responsibilities:\nDesign, develop, and execute comprehensive test strategies, test plans, and test cases aligned with functional and non-functional requirements.\nPerform end-to-end system validation, including functional, integration, system, and regression testing across distributed applications.\nDevelop and execute test scenarios for applications deployed on Kubernetes clusters, validating scalability, resiliency, and fault tolerance under dynamic workloads\nImplement and drive Behavior Driven Development (BDD) practices and contribute to quality engineering culture.\nValidate application behavior and performance in edge computing environments, ensuring reliability under constrained network, latency, and offline scenarios\nManage the defect lifecycle, including identification, logging, prioritization, tracking, and closure using standard t",
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
+   "description": "Through our dedicated associates, Conduent delivers mission-critical services and solutions on behalf of Fortune 100 companies and over 500 governments - creating exceptional outcomes for our clients and the millions of people who count on them. You have an opportunity to personally thrive, make a difference and be part of a culture where individuality is noticed and valued every day.\nJD for Manual QA Tester (C05) – US Healthcare - Web Application Testing\nExperience: 2-3 Years\nLocation: Hyderabad / Remote / Hybrid\nEmployment Type: Full-Time\nJob Summary\nWe are seeking a skilled Manual QA Tester with experience in US Healthcare applications and web-based testing . The ideal candidate will be responsible for requirement analysis, test case design, test execution, defect tracking, and ensuring high-quality software releases in an Agile environment.\nKey Responsibilities\nAnalyze business requirements, user stories, and acceptance criteria.\nCreate and execute test cases for Functional, Integration, Regression, Smoke, and UAT testing.\nIdentify, document, and track defects using Azure DevOps or Jira.\nPerform end-to-end testing of web applications and healthcare workflows.\nValidate data using SQL queries and backend database testing.\nCollaborate with Business Analysts, Developers, and Product Owners.\nRequired Skills\n2-3 years of Manual Testing experience with SDLC, STLC, and Agile methodologies\nExperience in US Healthcare domain is required.\nKnowledge of Claims, Provider, Member, Eligibility, Benefits, Authorizations and Finance module.\nEDI Transactions (837, 835, 834, 270/271 and 276/277)\nStrong SQL knowledge for data validation.\nStrong experience in Web Application Testing.\nHands-on experience with Azure DevOps or Jira.\nExcellent analytical, troubleshooting, and communication skills.\nGood-to-Have Skills\nAutomation testing experience (Selenium/TestNG/Katalon or similar frameworks).\nJava programming knowledge.\nAPI testing using Postman or similar tools.\nExperience with AI-ass",
+   "email": "FTADAAA@conduent.com",
+   "checked": "2026-12-20T00:01:22.354399+00:00"
   },
   {
    "title": "Manual Test Analyst /Manual Tester",
@@ -213,57 +113,6 @@
    "posted": "2026-12-19T18:34:49.408947+00:00"
   },
   {
-   "title": "Game Studio Tester I",
-   "company": "Bluberi",
-   "location": "Drummondville, Quebec, Canada",
-   "url": "https://ca.linkedin.com/jobs/view/game-studio-tester-i-at-bluberi-4503305793",
-   "apply_url": "https://ca.linkedin.com/jobs/view/game-studio-tester-i-at-bluberi-4503305793",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "QA Engineer",
-   "company": "GamblingCareers.com",
-   "location": "Sofia, Sofia City, Bulgaria",
-   "url": "https://bg.linkedin.com/jobs/view/qa-engineer-at-gamblingcareers-com-4504300391",
-   "apply_url": "https://bg.linkedin.com/jobs/view/qa-engineer-at-gamblingcareers-com-4504300391",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "closed": false,
-   "checked": "2026-12-19T18:34:49.408947+00:00",
-   "description": "The QA Engineer role is a critical part of the software delivery lifecycle, responsible for ensuring product quality, validating new functionality, performing test plans, identifying and documenting defects, supporting defect resolution, and enabling successful releases across multiple initiatives. The role also contributes to continuous quality improvement and provides crucial feedback to development and product teams.\nWhat You'll Do\nDevelop and complete test plans and test scripts for new and existing game themes and operating systems.\nSubmit and track any product issues found during testing to ensure they are resolved.\nProvide input to the project status report for each assigned project.\nReproduce issues as necessary to assist software development in resolving them.\nProvide feedback for continuous test improvement.\nDetect, separate, and record bugs clearly and concisely in a bug tracker in English.\nMaintain open communication with your immediate manager and ensure that performance standards and expectations are met.\nRegularly update and discuss ongoing tasks and projects with your direct manager.\nProvide timely progress reports and seek mentorship as needed to ensure efficient workflow.\nAttend and contribute to team huddles, meetings, and ad hoc meetings as required.\nSupport additional tasks and projects as designated by supervisors or management to advance department and organizational objectives.\nWhat We're Looking For\nProven experience in QA engineering or software testing.\nOutstanding attention to detail and problem-solving skills.\nSolid knowledge of designing test plans and test scripts.\nAbility to detect, separate, and record bugs effectively.\nExcellent communication skills in English, both written and verbal.\nExperience with bug tracking tools and software development collaboration.\nAbility to sustain open communication and deliver timely progress updates.\nStrong capability to work closely with all relevant parties, both inside and outside the company.\nAmb",
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "Software Test Engineer (m/w/d) CGM MEDICO",
-   "company": "CompuGroup Medical SE & Co. KGaA",
-   "location": "Sankt Wolfgang, Bavaria, Germany",
-   "url": "https://de.linkedin.com/jobs/view/software-test-engineer-m-w-d-cgm-medico-at-compugroup-medical-se-co-kgaa-4486994997",
-   "apply_url": "https://de.linkedin.com/jobs/view/software-test-engineer-m-w-d-cgm-medico-at-compugroup-medical-se-co-kgaa-4486994997",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
-   "title": "Quality Assurance Analyst",
-   "company": "ECI",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-eci-4487796412",
-   "apply_url": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-eci-4487796412",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-19T18:34:49.408947+00:00"
-  },
-  {
    "title": "Sr. Test Engineer - Network and Protocols - Python",
    "company": "EgyBell_Facility_Management_Solutions",
    "location": "Cairo, Egypt",
@@ -275,6 +124,18 @@
    "closed": false,
    "checked": "2026-12-19T14:16:48.495733+00:00",
    "description": "EgyBell is hiring a Test Engineer for a multinational telecommunications company.\nThis role requires a strong background in network protocol testing, packet-level analysis, and Python-based test automation framework development . The ideal candidate will have hands-on experience testing network traffic, validate protocol behavior, and build automated test frameworks for functional, regression, and performance testing.\nKey requirements include Python test automation framework development, Wireshark/tcpreplay, Napatech or comparable SmartNIC hardware, Bamboo, Docker, Ansible/Terraform, and C/C++ codebase understanding. Experience with telecom/network protocols is also relevant.\nWhat you will need:\nAdvanced Python scripting - building and maintaining test automation frameworks (not just writing scripts): reusable test libraries, fixtures, and CI-integrated suites.\nAbility to design automated test frameworks that validate protocol behavior, packet-processing pipelines, and service/API boundaries end-to-end.\nExperience with traffic generation/replay tools (e.g. tcpreplay ) and packet capture/analysis tools ( Wireshark ) for functional and regression testing of protocol state machines.\nLoad and performance testing experience - benchmarking throughput/latency under sustained traffic.\nExperience with Napatech (or comparable SmartNIC) capture hardware for generating and validating high-speed test traffic.\nCI/CD experience with Atlassian Bamboo - integrating automated suites into build pipelines, triggering/monitoring runs, reporting results.\nDocker container experience - standing up and debugging test environments inside containers.\nInfrastructure-as-code exposure ( Ansible/Terraform ) - provisioning repeatable RHEL test environments.\nTest case design and defect tracking (Jira) - clear, reproducible bug reports and maintained regression suites.\nAbility to translate technical specifications and requirements into test plans that catch edge cases before release.\nUses AI assista",
+   "first_seen": "2026-12-19T14:16:48.495733+00:00",
+   "posted": "2026-12-19T14:16:48.495733+00:00"
+  },
+  {
+   "title": "Tester II - Software Testing",
+   "company": "UST",
+   "location": "Chennai, Tamil Nadu, India",
+   "url": "https://in.linkedin.com/jobs/view/tester-ii-software-testing-at-ust-4493889286",
+   "apply_url": "https://in.linkedin.com/jobs/view/tester-ii-software-testing-at-ust-4493889286",
+   "date": "2026-12-19",
+   "source": "LinkedIn",
+   "remote": true,
    "first_seen": "2026-12-19T14:16:48.495733+00:00",
    "posted": "2026-12-19T14:16:48.495733+00:00"
   },
@@ -294,30 +155,6 @@
    "posted": "2026-12-19T14:16:48.495733+00:00"
   },
   {
-   "title": "QA / Software Tester（英语流利）",
-   "company": "Syntronic - A Global Design House",
-   "location": "Chengdu, Sichuan, China",
-   "url": "https://cn.linkedin.com/jobs/view/qa-software-tester%EF%BC%88%E8%8B%B1%E8%AF%AD%E6%B5%81%E5%88%A9%EF%BC%89-at-syntronic-a-global-design-house-4503323608",
-   "apply_url": "https://cn.linkedin.com/jobs/view/qa-software-tester%EF%BC%88%E8%8B%B1%E8%AF%AD%E6%B5%81%E5%88%A9%EF%BC%89-at-syntronic-a-global-design-house-4503323608",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T14:16:48.495733+00:00",
-   "posted": "2026-12-19T14:16:48.495733+00:00"
-  },
-  {
-   "title": "Tester II - Software Testing",
-   "company": "UST",
-   "location": "Chennai, Tamil Nadu, India",
-   "url": "https://in.linkedin.com/jobs/view/tester-ii-software-testing-at-ust-4493889286",
-   "apply_url": "https://in.linkedin.com/jobs/view/tester-ii-software-testing-at-ust-4493889286",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T14:16:48.495733+00:00",
-   "posted": "2026-12-19T14:16:48.495733+00:00"
-  },
-  {
    "title": "- Develop UAT scenarios and support clients through testing and validation.",
    "company": "@OPENVACANCIES2022",
    "location": "البلد غير مذكور",
@@ -331,70 +168,6 @@
    "email": "meram.essam@flairstech.com",
    "first_seen": "2026-12-19T14:16:48.495733+00:00",
    "posted": "2026-12-19T08:27:45+00:00"
-  },
-  {
-   "title": "Software Test Engineer, APAC Identity Engineering",
-   "company": "Entrust",
-   "location": "Punggol, North East Community Development Council, Singapore",
-   "url": "https://sg.linkedin.com/jobs/view/software-test-engineer-apac-identity-engineering-at-entrust-4503328834",
-   "apply_url": "https://sg.linkedin.com/jobs/view/software-test-engineer-apac-identity-engineering-at-entrust-4503328834",
-   "date": "2026-12-19",
-   "source": "LinkedIn",
-   "remote": true,
-   "closed": false,
-   "checked": "2026-12-19T08:15:00.741619+00:00",
-   "description": "Join us at Entrust\nAt Entrust, we’re shaping the future of identity centric security solutions. From our comprehensive portfolio of solutions to our flexible, global workplace, we empower careers, foster collaboration, and build solutions that help keep the world moving safely.\nEntrust's values are a cornerstone of who we are, our future business growth and how our people grow through it. We model our values by demonstrating that Customer Trust Is Earned , moving with purpose because Speed Is Intentional , taking accountability because We Own the Outcome , and building a collaborative culture where One Entrust Wins Together .\nGet to Know Us\nHeadquartered in Minnesota, Entrust is an industry leader in identity-centric security solutions, serving over 150 countries with cutting-edge, scalable technologies. But our secret weapon? Our people. It’s the curiosity, dedication, and innovation that drive our success and help us anticipate the future.\nSoftware Test Engineer, APAC Identity Engineering\nOwn automation and release-quality evidence for secure APAC identity\ncapabilities\nLOCATION\nSingapore (Entrust APAC Hub)\nDEPARTMENT\nEngineering – Identity\nTEAM\nAPAC Identity Engineering\nCAREER LEVEL\nTest Engineer (P2)\nREPORTS TO\nEngineering Manager, APAC Identity Engineering\nEMPLOYMENT\nFull-time\nAbout The APAC Identity Engineering Team\nThe APAC Identity Engineering team is a new Singapore-based team focused on accelerating regional growth with locally trusted identity verification and authentication capabilities. It works alongside an established Entrust APAC Hub office and a Singapore-based Product Manager.\nThe team will deepen priority markets including the Philippines, Malaysia, and Australia, while supporting opportunity validation across Singapore, Japan, and Thailand, and preparing for later markets such as Indonesia, India, South Korea, and Vietnam. Its work spans government digital ID and authoritative data-source integrations, local databases, partner connectivity, data-r",
-   "email": "accessibility@entrust.com",
-   "first_seen": "2026-12-19T08:15:00.741619+00:00",
-   "posted": "2026-12-19T08:15:00.741619+00:00"
-  },
-  {
-   "title": "Ingénieur QA / Testeur Logiciel Confirmé (H/F)",
-   "company": "STEP UP",
-   "location": "Martigues, Provence-Alpes-Côte d'Azur, France",
-   "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qa-testeur-logiciel-confirm%C3%A9-h-f-at-step-up-4504192268",
-   "apply_url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-qa-testeur-logiciel-confirm%C3%A9-h-f-at-step-up-4504192268",
-   "date": "2026-12-18",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T14:16:48.495733+00:00",
-   "posted": "2026-12-18T23:59:00+00:00"
-  },
-  {
-   "title": "QA Analyst (IT Statewide Analyst 1, 2, or 3, PMO 50692227)",
-   "company": "State of Louisiana",
-   "location": "Baton Rouge, LA",
-   "url": "https://www.linkedin.com/jobs/view/qa-analyst-it-statewide-analyst-1-2-or-3-%C2%A0pmo-50692227-at-state-of-louisiana-4502571394",
-   "apply_url": "https://www.linkedin.com/jobs/view/qa-analyst-it-statewide-analyst-1-2-or-3-%C2%A0pmo-50692227-at-state-of-louisiana-4502571394",
-   "date": "2026-12-18",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-18T23:59:00+00:00"
-  },
-  {
-   "title": "Quality Assurance Tester",
-   "company": "VyStar Credit Union",
-   "location": "Metro Jacksonville",
-   "url": "https://www.linkedin.com/jobs/view/quality-assurance-tester-at-vystar-credit-union-4504186690",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-assurance-tester-at-vystar-credit-union-4504186690",
-   "date": "2026-12-18",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T21:39:31.013118+00:00",
-   "posted": "2026-12-18T23:59:00+00:00"
-  },
-  {
-   "title": "Senior Game QA Tester (m/f/d)",
-   "company": "welevel",
-   "location": "Munich, Bavaria, Germany",
-   "url": "https://de.linkedin.com/jobs/view/senior-game-qa-tester-m-f-d-at-welevel-4504142107",
-   "apply_url": "https://de.linkedin.com/jobs/view/senior-game-qa-tester-m-f-d-at-welevel-4504142107",
-   "date": "2026-12-18",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-19T18:34:49.408947+00:00",
-   "posted": "2026-12-18T23:59:00+00:00"
   },
   {
    "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
