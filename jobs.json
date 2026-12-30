@@ -1,13 +1,28 @@
 {
- "updated": "2026-12-30T14:59:51.562217+00:00",
+ "updated": "2026-12-30T21:12:16.361767+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-30T14:59:51.562217+00:00",
+   "LinkedIn": "2026-12-30T21:12:16.361767+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-30T14:59:51.562217+00:00"
+   "Telegram": "2026-12-30T21:12:16.361767+00:00"
   }
  },
  "jobs": [
+  {
+   "title": "Cross-Functional Collaboration: Work closely with developers, QA, and UI/UX designers to resolve blockers, validate deli",
+   "company": "@OPENVACANCIES2022",
+   "location": "Egypt",
+   "url": "https://t.me/OPENVACANCIES2022/5740",
+   "apply_url": "https://t.me/OPENVACANCIES2022/5740",
+   "date": "2026-12-30T17:20:27+00:00",
+   "source": "Telegram",
+   "remote": false,
+   "unspecified": false,
+   "description": "Hiring Product Owner\nCompany: Xyris Digital Solutions\nLocation: Maadi, Cairo (Hybrid)\nReports to: Head of Product Management\nAbout the Role:\nXyris Digital Solutions is a dynamic software house delivering custom digital products across a wide variety of industries and technologies. We’re looking for a sharp, organized Product Owner who thrives on variety and wants to build real ownership across diverse product domains.\nIf you enjoy translating complex business problems into clear requirements, keeping sprints moving smoothly, and acting as the trusted bridge between clients and engineering teams, this role gives you hands-on exposure to products from discovery through delivery.\nWhat You’ll Do\nScope Definition & PRDs: Break down client visions and business needs into clear, actionable Product Requirements Documents (PRDs) with well-defined scope and acceptance criteria.\nBacklog & User Story Writing: Write clear, developer-ready user stories, prioritize the product backlog, and ensure every item is ready before sprint planning.\nSprint Management: Lead and facilitate agile ceremonies (planning, refinement, reviews, and daily syncs) to keep delivery predictable and aligned with goals.\nClient Communication: Serve as the primary point of contact for clients regarding delivery timelines, progress updates, and change requests—managing expectations clearly and professionally.\nCross-Functional Collaboration: Work closely with developers, QA, and UI/UX designers to resolve blockers, validate deliverables, and maintain high product quality.\nWhat We’re Looking For\nExperience: 2–4 years of experience as a Product Owner, Business Analyst, or similar role—ideally within a software house or fast-paced agile environment.\nHybrid Mindset: Open to candidates from either a technical or business background, as long as you have a solid foundational understanding of both software development concepts and business logic.\nCommunication: Strong English and Arabic communication skills (written a",
+   "email": "Peter.Ayad@xyrisdigital.com",
+   "first_seen": "2026-12-30T21:12:16.361767+00:00",
+   "posted": "2026-12-30T17:20:27+00:00"
+  },
   {
    "title": "SW QA Engineer – Simcenter X (AltairOne Apps)",
    "company": "Siemens",
@@ -45,126 +60,6 @@
    "posted": "2026-12-30T14:59:51.562217+00:00"
   },
   {
-   "title": "QA Coordinator (Qualification & Validation)",
-   "company": "Viatris",
-   "location": "Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/qa-coordinator-qualification-validation-at-viatris-4507380045",
-   "apply_url": "https://eg.linkedin.com/jobs/view/qa-coordinator-qualification-validation-at-viatris-4507380045",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "Ingénieur QA & Tests Logiciels (H/F) – Fintech & Monétique",
-   "company": "3S pay",
-   "location": "Hydra, Algiers, Algeria",
-   "url": "https://dz.linkedin.com/jobs/view/ing%C3%A9nieur-qa-tests-logiciels-h-f-%E2%80%93-fintech-mon%C3%A9tique-at-3s-pay-4505364336",
-   "apply_url": "https://dz.linkedin.com/jobs/view/ing%C3%A9nieur-qa-tests-logiciels-h-f-%E2%80%93-fintech-mon%C3%A9tique-at-3s-pay-4505364336",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "Software Test Engineer, Application SW",
-   "company": "Ambu",
-   "location": "Ballerup, Capital Region of Denmark, Denmark",
-   "url": "https://dk.linkedin.com/jobs/view/software-test-engineer-application-sw-at-ambu-4499031073",
-   "apply_url": "https://dk.linkedin.com/jobs/view/software-test-engineer-application-sw-at-ambu-4499031073",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "Test Engineer / Senior Test Engineer",
-   "company": "Atos",
-   "location": "Çankaya, Ankara, Türkiye",
-   "url": "https://tr.linkedin.com/jobs/view/test-engineer-senior-test-engineer-at-atos-4497955187",
-   "apply_url": "https://tr.linkedin.com/jobs/view/test-engineer-senior-test-engineer-at-atos-4497955187",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "QA Engineer",
-   "company": "NiCE",
-   "location": "Southampton, England, United Kingdom",
-   "url": "https://uk.linkedin.com/jobs/view/qa-engineer-at-nice-4497418506",
-   "apply_url": "https://uk.linkedin.com/jobs/view/qa-engineer-at-nice-4497418506",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "QA Engineer (Functional & Automation + AI Testing)",
-   "company": "Aubay Spain",
-   "location": "Barcelona, Catalonia, Spain",
-   "url": "https://es.linkedin.com/jobs/view/qa-engineer-functional-automation-%2B-ai-testing-at-aubay-spain-4505377108",
-   "apply_url": "https://es.linkedin.com/jobs/view/qa-engineer-functional-automation-%2B-ai-testing-at-aubay-spain-4505377108",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "Software QA Engineer(TC29813)",
-   "company": "Supermicro",
-   "location": "Bade District, Taoyuan City, Taiwan",
-   "url": "https://tw.linkedin.com/jobs/view/software-qa-engineer-tc29813-at-supermicro-4447734868",
-   "apply_url": "https://tw.linkedin.com/jobs/view/software-qa-engineer-tc29813-at-supermicro-4447734868",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "Test Engineer",
-   "company": "AAMVA (American Association of Motor Vehicle Administrators)",
-   "location": "Arlington, VA",
-   "url": "https://www.linkedin.com/jobs/view/test-engineer-at-aamva-american-association-of-motor-vehicle-administrators-4507371022",
-   "apply_url": "https://www.linkedin.com/jobs/view/test-engineer-at-aamva-american-association-of-motor-vehicle-administrators-4507371022",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "QA Engineer (Manual, Automation)",
-   "company": "DigiEx Group",
-   "location": "Ho Chi Minh City Metropolitan Area",
-   "url": "https://vn.linkedin.com/jobs/view/qa-engineer-manual-automation-at-digiex-group-4506508681",
-   "apply_url": "https://vn.linkedin.com/jobs/view/qa-engineer-manual-automation-at-digiex-group-4506508681",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "QA Automation Engineer With PlayWright",
-   "company": "NTT DATA Europe & Latam",
-   "location": "Iaşi, Iaşi, Romania",
-   "url": "https://ro.linkedin.com/jobs/view/qa-automation-engineer-with-playwright-at-ntt-data-europe-latam-4497432552",
-   "apply_url": "https://ro.linkedin.com/jobs/view/qa-automation-engineer-with-playwright-at-ntt-data-europe-latam-4497432552",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
    "title": "Full- Time Software Testing &QA Automation Instructor",
    "company": "AMIT Learning",
    "location": "Qesm El Maadi, Cairo, Egypt",
@@ -189,90 +84,6 @@
    "posted": "2026-12-30T09:51:53+00:00"
   },
   {
-   "title": "Software QA Engineer",
-   "company": "RAPP",
-   "location": "Vacoas, Plaines Wilhems District, Mauritius",
-   "url": "https://mu.linkedin.com/jobs/view/software-qa-engineer-at-rapp-4420439919",
-   "apply_url": "https://mu.linkedin.com/jobs/view/software-qa-engineer-at-rapp-4420439919",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
-   "title": "Quality Assurance Engineer",
-   "company": "RF-SMART",
-   "location": "Jacksonville, FL",
-   "url": "https://www.linkedin.com/jobs/view/quality-assurance-engineer-at-rf-smart-4505098689",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-assurance-engineer-at-rf-smart-4505098689",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
-   "title": "Quality Engineer (m/f/x) IT DACHSER platform (Porto)",
-   "company": "DACHSER",
-   "location": "Porto, Porto, Portugal",
-   "url": "https://pt.linkedin.com/jobs/view/quality-engineer-m-f-x-it-dachser-platform-porto-at-dachser-4502153712",
-   "apply_url": "https://pt.linkedin.com/jobs/view/quality-engineer-m-f-x-it-dachser-platform-porto-at-dachser-4502153712",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
-   "title": "QA Engineer I",
-   "company": "Komatsu",
-   "location": "Tucson, AZ",
-   "url": "https://www.linkedin.com/jobs/view/qa-engineer-i-at-komatsu-4467275584",
-   "apply_url": "https://www.linkedin.com/jobs/view/qa-engineer-i-at-komatsu-4467275584",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
-   "title": "Software Quality Assurance Automation Engineer",
-   "company": "Cognizant",
-   "location": "Phoenix, AZ",
-   "url": "https://www.linkedin.com/jobs/view/software-quality-assurance-automation-engineer-at-cognizant-4506262397",
-   "apply_url": "https://www.linkedin.com/jobs/view/software-quality-assurance-automation-engineer-at-cognizant-4506262397",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
-   "title": "Quality Engineer Senior Associate",
-   "company": "Cognizant",
-   "location": "Earth City, MO",
-   "url": "https://www.linkedin.com/jobs/view/quality-engineer-senior-associate-at-cognizant-4506258622",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-engineer-senior-associate-at-cognizant-4506258622",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
-   "title": "Test Automation Engineer - Tieto Banktech (m/f/d)",
-   "company": "Tieto",
-   "location": "Oslo, Oslo, Norway",
-   "url": "https://no.linkedin.com/jobs/view/test-automation-engineer-tieto-banktech-m-f-d-at-tieto-4507068155",
-   "apply_url": "https://no.linkedin.com/jobs/view/test-automation-engineer-tieto-banktech-m-f-d-at-tieto-4507068155",
-   "date": "2026-12-29",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-29T23:59:00+00:00"
-  },
-  {
    "title": "Perform vulnerability assessments and support security testing.",
    "company": "@OPENVACANCIES2022",
    "location": "البلد غير مذكور",
@@ -287,21 +98,6 @@
    "email": "hr.pharma.cpi@gmail.com",
    "first_seen": "2026-12-28T20:59:46.842133+00:00",
    "posted": "2026-12-28T13:41:07+00:00"
-  },
-  {
-   "title": "Fawry is Hiring: Automation Testing Lead",
-   "company": "@OPENVACANCIES2022",
-   "location": "البلد غير مذكور",
-   "url": "https://t.me/OPENVACANCIES2022/5720",
-   "apply_url": "https://t.me/OPENVACANCIES2022/5720",
-   "date": "2026-12-26T20:10:46+00:00",
-   "source": "Telegram",
-   "remote": false,
-   "unspecified": true,
-   "description": "Fawry is Hiring: Automation Testing Lead\nAre you passionate about test automation and building reliable, high-quality digital experiences? At Fawry, you’ll help power the future of digital payments used by millions every day.\n⚙️ What You’ll Do:\n- Design and build scalable automation frameworks using Selenium, Appium, Java & POM\n- Develop robust and maintainable automated test suites\n- Create clear and insightful HTML reports for test execution results\n- Ensure performance, reliability, and stability across complex systems\n- Collaborate closely with developers, product owners, and DevOps teams\n🧠 What You Bring:\n- 6-9 years experience in automation & performance testing\n- Strong hands-on experience with Java, SQL, and test automation frameworks\n- Solid understanding of API testing (REST/SOAP)\n- Experience with CI/CD tools (e.g., Jenkins, GitLab CI)\n- Familiarity with Agile/Scrum environments\n- Strong analytical and debugging skills\n💡 Nice to Have:\n- Experience with test management tools (Jira, TestRail, Zephyr)\n- Knowledge of performance testing tools (JMeter, Gatling)\n- Basic understanding of Docker / cloud environments\n- Exposure to BDD frameworks (Cucumber)\n🤝 Soft Skills We Value:\n-Leadership and mentoring ability (especially for Lead roles)\n- Strong ownership mindset and attention to quality\n- Excellent communication and stakeholder management\n- Problem-solving in fast-paced environments\n📩 Apply now: Shireen.Khaled@Fawry.com",
-   "email": "Shireen.Khaled@Fawry.com",
-   "first_seen": "2026-12-26T22:18:59.573336+00:00",
-   "posted": "2026-12-26T20:10:46+00:00"
   },
   {
    "title": "Senior Automation Engineer, IT",
