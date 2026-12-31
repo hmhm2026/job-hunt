@@ -1,24 +1,89 @@
 {
- "updated": "2026-12-31T08:38:13.552671+00:00",
+ "updated": "2026-12-31T16:44:55.967582+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-31T08:38:13.552671+00:00",
+   "LinkedIn": "2026-12-31T16:44:55.967582+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-31T08:38:13.552671+00:00"
+   "Telegram": "2026-12-31T16:44:55.967582+00:00"
   }
  },
  "jobs": [
   {
-   "title": "Technical Quality Assurance Manager",
-   "company": "Bromcom Computers Plc",
+   "title": "Automation QA Engineer - AI Systems (Senior Consultant) - AI Hub - Cairo",
+   "company": "EY",
+   "location": "Cairo, Cairo, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/automation-qa-engineer-ai-systems-senior-consultant-ai-hub-cairo-at-ey-4411702011",
+   "apply_url": "https://eg.linkedin.com/jobs/view/automation-qa-engineer-ai-systems-senior-consultant-ai-hub-cairo-at-ey-4411702011",
+   "date": "2026-12-31",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-31T16:44:55.967582+00:00",
+   "posted": "2026-12-31T16:44:55.967582+00:00"
+  },
+  {
+   "title": "Quality Engineer III",
+   "company": "geidea",
+   "location": "New Cairo, Cairo, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/quality-engineer-iii-at-geidea-4507593139",
+   "apply_url": "https://eg.linkedin.com/jobs/view/quality-engineer-iii-at-geidea-4507593139",
+   "date": "2026-12-31",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-31T16:44:55.967582+00:00",
+   "posted": "2026-12-31T16:44:55.967582+00:00"
+  },
+  {
+   "title": "L3 Automation Engineer",
+   "company": "DXC Technology",
+   "location": "Cairo, Cairo, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/l3-automation-engineer-at-dxc-technology-4483605188",
+   "apply_url": "https://eg.linkedin.com/jobs/view/l3-automation-engineer-at-dxc-technology-4483605188",
+   "date": "2026-12-31",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2026-12-31T16:44:55.967582+00:00",
+   "posted": "2026-12-31T16:44:55.967582+00:00"
+  },
+  {
+   "title": "🔹 QA Engineer",
+   "company": "@OPENVACANCIES2022",
+   "location": "البلد غير مذكور",
+   "url": "https://t.me/OPENVACANCIES2022/5743",
+   "apply_url": "https://careers.ispace.eg/",
+   "date": "2026-12-31T16:39:44+00:00",
+   "source": "Telegram",
+   "remote": false,
+   "unspecified": true,
+   "description": "We’re Growing at iSpace Technology ! 🚀\nAs we continue to expand our team, we’re looking for talented professionals to join us in building innovative software solutions.\nOpen Positions:\n🔹 Technical Project Manager\n🔹 Software Engineer (.NET)\n🔹 QA Engineer\nExplore our opportunities and apply through our careers portal:\nhttps://careers.ispace.eg 🔗",
+   "first_seen": "2026-12-31T16:44:55.967582+00:00",
+   "posted": "2026-12-31T16:39:44+00:00"
+  },
+  {
+   "title": "🚀 We’re Hiring: Automation Test Engineer (Selenium)",
+   "company": "@OPENVACANCIES2022",
+   "location": "Egypt",
+   "url": "https://t.me/OPENVACANCIES2022/5741",
+   "apply_url": "https://t.me/OPENVACANCIES2022/5741",
+   "date": "2026-12-31T14:54:02+00:00",
+   "source": "Telegram",
+   "remote": false,
+   "unspecified": false,
+   "description": "🚀 We’re Hiring: Automation Test Engineer (Selenium)\n📍 Remote | Egypt-based\nStill testing the same thing by hand? Let Selenium do the heavy lifting 🤖\nJoin our team and build automation that catches bugs before users do.\n🔧 What you’ll do\n▪️ Design and maintain automated test scripts with Selenium WebDriver\n▪️ Build and improve test automation frameworks\n▪️ Run regression tests and analyze results\n▪️ Log and track defects, working closely with developers\n▪️ Integrate tests into CI/CD pipelines\n☑ What you bring\n▪️ Hands-on experience in Selenium automation testing\n▪️ Strong coding skills in Java, Python, or C#\n▪️ Experience with TestNG, JUnit, or PyTest\n▪️ Good knowledge of Git, Jira, and Agile\n▪️ API testing basics\n⭐ Nice to have: Jenkins, Cucumber/BDD, ISTQB certification\n📩 Based in Egypt? Send your CV to cvs@sbs-sa.net with the subject “Automation Tester”",
+   "email": "cvs@sbs-sa.net",
+   "first_seen": "2026-12-31T16:44:55.967582+00:00",
+   "posted": "2026-12-31T14:54:02+00:00"
+  },
+  {
+   "title": "App Testers wanted in Switzerland!",
+   "company": "Tester Work",
    "location": "Remote job",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-technical-quality-assurance-manager-bromley-362552",
-   "apply_url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-technical-quality-assurance-manager-bromley-362552",
-   "date": "2026-12-31T06:31:45+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-384635",
+   "apply_url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-384635",
+   "date": "2026-12-31T09:51:47+00:00",
    "source": "Arbeitnow",
    "remote": true,
-   "first_seen": "2026-12-31T08:38:13.552671+00:00",
-   "posted": "2026-12-31T06:31:45+00:00"
+   "first_seen": "2026-12-31T16:44:55.967582+00:00",
+   "posted": "2026-12-31T09:51:47+00:00"
   },
   {
    "title": "Cross-Functional Collaboration: Work closely with developers, QA, and UI/UX designers to resolve blockers, validate deli",
@@ -34,45 +99,6 @@
    "email": "Peter.Ayad@xyrisdigital.com",
    "first_seen": "2026-12-30T21:12:16.361767+00:00",
    "posted": "2026-12-30T17:20:27+00:00"
-  },
-  {
-   "title": "SW QA Engineer – Simcenter X (AltairOne Apps)",
-   "company": "Siemens",
-   "location": "Qesm 2nd New Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/sw-qa-engineer-%E2%80%93-simcenter-x-altairone-apps-at-siemens-4483224608",
-   "apply_url": "https://eg.linkedin.com/jobs/view/sw-qa-engineer-%E2%80%93-simcenter-x-altairone-apps-at-siemens-4483224608",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00",
-   "closed": false,
-   "description": "We are Siemens\nSiemens Digital Industries Software is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in our daily lives are being conceived and manufactured using our software.\nSiemens Digital Industries Software is looking for a Software QA Engineer to join our Engineering Intelligence team and help ensure the quality, reliability, and performance of cloud-delivered engineering applications used by global manufacturers.\nYou will work with quality engineers, developers, product owners, and engineering domain experts to define and execute end-to-end workflows across SaaS, OnPrem, and High Performance Computing (HPC) environments. The role combines software quality engineering with engineering simulation workflows, cloud technologies, automation, and complex distributed systems.\nYou will play a key role in ensuring that our applications not only function correctly, but also deliver reliable and credible engineering results.\nKey Responsibilities\nDesign and execute comprehensive testing: Plan and perform functional, integration, system, exploratory, end-to-end, and performance testing for complex engineering and cloud-delivered applications.\nValidate engineering workflows: Test simulation-driven workflows from model setup and execution through solver behavior and result validation, ensuring both functional correctness and engineering credibility.\nBuild test automation: Develop, maintain, and enhance automated test suites using modern frameworks such as Playwright, Cypress, Selenium, or similar technologies to improve regression coverage and release efficiency.\nTest cloud and distributed applications: Validate web-based and cloud-native applications across microservices, event-driven architectures, and distributed environments.\nAnalyze and troubleshoot quality issues: Investigate failures, defects, perfo",
-   "checked": "2026-12-31T08:38:13.552671+00:00"
-  },
-  {
-   "title": "Software QA Engineer - Physics AI",
-   "company": "Siemens",
-   "location": "Qesm 2nd New Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/software-qa-engineer-physics-ai-at-siemens-4483234482",
-   "apply_url": "https://eg.linkedin.com/jobs/view/software-qa-engineer-physics-ai-at-siemens-4483234482",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
-  },
-  {
-   "title": "Data & Analytics Quality Engineer",
-   "company": "etisalat cx solutions",
-   "location": "Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277",
-   "apply_url": "https://eg.linkedin.com/jobs/view/data-analytics-quality-engineer-at-etisalat-cx-solutions-4507385277",
-   "date": "2026-12-30",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-30T14:59:51.562217+00:00",
-   "posted": "2026-12-30T14:59:51.562217+00:00"
   },
   {
    "title": "App Testers wanted in Switzerland!",
