@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T22:18:24.078163+00:00",
+ "updated": "2027-01-01T02:54:09.853846+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2026-12-31T22:18:24.078163+00:00",
+   "LinkedIn": "2027-01-01T02:54:09.853846+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2026-12-31T22:18:24.078163+00:00"
+   "Telegram": "2027-01-01T02:54:09.853846+00:00"
   }
  },
  "jobs": [
@@ -17,11 +17,11 @@
    "date": "2026-12-31",
    "source": "LinkedIn",
    "remote": false,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00",
    "closed": false,
+   "checked": "2026-12-31T22:18:24.078163+00:00",
    "description": "Job Purpose\nAir Arabia Egypt is seeking a qualified and motivated Quality Assurance Engineer to support the effectiveness of the airline’s Quality Assurance and Compliance Monitoring System.\nKey Competency\nThe successful candidate should be able to transform audit and operational data into meaningful KPIs, trends, and management dashboards that provide clear oversight of departmental performance and enable early detection of deficiencies, recurring non-compliance, and areas requiring improvement.\nKey Responsibilities\nConduct audits, inspections, surveillance, and spot checks across airline operational departments in accordance with ECAA, IOSA, Company standards, and approved procedures.\nSupport the preparation and implementation of the Annual Quality Audit Plan.\nIdentify non-compliances, operational deficiencies, and recurring findings, and monitor corrective actions through effective closure.\nPerform root cause analysis and verify the effectiveness of corrective and preventive actions.\nDevelop, monitor, analyse, and plot departmental Quality and Operational KPIs using charts, and trend analysis.\nUse KPI results, audit findings, and performance trends to identify areas of underperformance, emerging deficiencies, and departments requiring enhanced oversight.\nPrepare Quality Performance Reports and management dashboards to support informed decision-making.\nConduct audits of suppliers, AMOs, GHAs, fuel providers, cargo operators, outstations, and other contracted service providers.\nSupport regulatory audits, IOSA activities, manual reviews, and liaison with relevant aviation authorities.\nMaintain accurate Quality Assurance records, findings, corrective actions, and compliance documentation.\nQualifications & Experience\nBachelor’s degree in Aircraft Engineering, Aviation Management, or equivalent aviation qualification.\nAt least three-year relevant experiences in Quality Assurance, Compliance Monitoring, airline operations, engineering, or aviation auditing.\nIOSA, ISO Le",
-   "checked": "2026-12-31T22:18:24.078163+00:00"
+   "first_seen": "2026-12-31T22:18:24.078163+00:00",
+   "posted": "2026-12-31T22:18:24.078163+00:00"
   },
   {
    "title": "Quality Assurance Section-Head.",
@@ -36,76 +36,16 @@
    "posted": "2026-12-31T22:18:24.078163+00:00"
   },
   {
-   "title": "QA Automation Engineer",
-   "company": "Travel Counsellors",
-   "location": "Manchester, England, United Kingdom",
-   "url": "https://uk.linkedin.com/jobs/view/qa-automation-engineer-at-travel-counsellors-4475440105",
-   "apply_url": "https://uk.linkedin.com/jobs/view/qa-automation-engineer-at-travel-counsellors-4475440105",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
+   "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+   "company": "Timetoact Group",
+   "location": "Köln",
+   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
+   "date": "2026-12-31T21:32:35+00:00",
+   "source": "Arbeitnow",
    "remote": true,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Quality Engineer-FullStack",
-   "company": "IBM",
-   "location": "Tempe, AZ",
-   "url": "https://www.linkedin.com/jobs/view/quality-engineer-fullstack-at-ibm-4490888141",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-engineer-fullstack-at-ibm-4490888141",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Quality Assurance Engineer, Prime Video Ads",
-   "company": "Prime Video & Amazon MGM Studios",
-   "location": "Seattle, WA",
-   "url": "https://www.linkedin.com/jobs/view/quality-assurance-engineer-prime-video-ads-at-prime-video-amazon-mgm-studios-4469273265",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-assurance-engineer-prime-video-ads-at-prime-video-amazon-mgm-studios-4469273265",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Quality Engineer-FullStack",
-   "company": "IBM",
-   "location": "Dallas, TX",
-   "url": "https://www.linkedin.com/jobs/view/quality-engineer-fullstack-at-ibm-4490816384",
-   "apply_url": "https://www.linkedin.com/jobs/view/quality-engineer-fullstack-at-ibm-4490816384",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Senior Software Quality Engineer",
-   "company": "Humana",
-   "location": "Boston, MA",
-   "url": "https://www.linkedin.com/jobs/view/senior-software-quality-engineer-at-humana-4488289276",
-   "apply_url": "https://www.linkedin.com/jobs/view/senior-software-quality-engineer-at-humana-4488289276",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Senior Software Quality Engineer",
-   "company": "Humana",
-   "location": "Louisville, KY",
-   "url": "https://www.linkedin.com/jobs/view/senior-software-quality-engineer-at-humana-4488270961",
-   "apply_url": "https://www.linkedin.com/jobs/view/senior-software-quality-engineer-at-humana-4488270961",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": true,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
+   "first_seen": "2027-01-01T02:54:09.853846+00:00",
+   "posted": "2026-12-31T21:32:35+00:00"
   },
   {
    "title": "Software Test Engineer",
