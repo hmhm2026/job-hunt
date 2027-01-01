@@ -1,25 +1,13 @@
 {
- "updated": "2027-01-01T18:28:46.695875+00:00",
+ "updated": "2027-01-01T23:59:03.433880+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2027-01-01T18:28:46.695875+00:00",
+   "LinkedIn": "2027-01-01T23:59:03.433880+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2027-01-01T18:28:46.695875+00:00"
+   "Telegram": "2027-01-01T23:59:03.433880+00:00"
   }
  },
  "jobs": [
-  {
-   "title": "Quality Assurance Section-Head..",
-   "company": "Tiba Starch & Glucose Manufacturing CO",
-   "location": "Qesm El Salahaia El Gadida, Sharkia, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/quality-assurance-section-head-at-tiba-starch-glucose-manufacturing-co-4507900727",
-   "apply_url": "https://eg.linkedin.com/jobs/view/quality-assurance-section-head-at-tiba-starch-glucose-manufacturing-co-4507900727",
-   "date": "2027-01-01",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2027-01-01T18:28:46.695875+00:00",
-   "posted": "2027-01-01T18:28:46.695875+00:00"
-  },
   {
    "title": "Data Automation Engineer",
    "company": "Arrow Electronics",
@@ -30,7 +18,10 @@
    "source": "LinkedIn",
    "remote": false,
    "first_seen": "2027-01-01T18:28:46.695875+00:00",
-   "posted": "2027-01-01T18:28:46.695875+00:00"
+   "posted": "2027-01-01T18:28:46.695875+00:00",
+   "closed": false,
+   "description": "Position\nData Automation Engineer\nJob Description\nAs a Data Automation Engineer, you will play a crucial role in developing and maintaining automated data processing systems. You will work closely with data analysts, and other stakeholders to design, implement, and optimize data pipelines, ensuring the efficient and accurate flow of data throughout the organization.\nWhat You'll Do\nDevelop and implement automated data pipelines for ingesting, processing, and storing structured and unstructured data.\nIntegrate data from various sources in both real-time and batch mechanisms and perform transformations to ensure consistency, accuracy, and reliability.\nImplement data quality checks and monitoring mechanisms to identify and address issues proactively.\nWrite code and scripts for automation of data processes using languages such as Python, Java, or Scala.\nLeverage ETL (Extract, Transform, Load) tools and frameworks [Apache spark, AWS Glue] for efficient data processing.\nCollaborate with other intelligent data teams.\nEnsure seamless data flow for machine learning and analytics applications.\nImplement monitoring systems to track data pipeline performance and identify areas for optimization.\nContinuously optimize data processes for efficiency and scalability.\nDocument data processes, system architecture, and codebase for knowledge sharing and future reference.\nKeep documentation up-to-date with any changes or enhancements to the data infrastructure.\nImplement and adhere to data security and compliance standards.\nCollaborate with security teams to ensure data protection and privacy.\nYou're a Perfect Fit If You Have\n1+ years of experience in data engineering, automation, or a related field.\nStrong understanding of data pipelines and data lifecycle management.\nProficiency in scripting languages like Python, Shell, or similar.\nExperience with data automation tools (Airflow, Luigi, etc.) a plus.\nExcellent analytical and problem-solving skills.\nStrong communication and collaboratio",
+   "checked": "2027-01-01T23:59:03.433880+00:00"
   },
   {
    "title": "Senior QA Manager Automation & AI - Fully Remote",
