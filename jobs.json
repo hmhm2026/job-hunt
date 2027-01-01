@@ -1,13 +1,49 @@
 {
- "updated": "2027-01-01T10:33:26.241439+00:00",
+ "updated": "2027-01-01T18:28:46.695875+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2027-01-01T10:33:26.241439+00:00",
+   "LinkedIn": "2027-01-01T18:28:46.695875+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2027-01-01T10:33:26.241439+00:00"
+   "Telegram": "2027-01-01T18:28:46.695875+00:00"
   }
  },
  "jobs": [
+  {
+   "title": "Quality Assurance Section-Head..",
+   "company": "Tiba Starch & Glucose Manufacturing CO",
+   "location": "Qesm El Salahaia El Gadida, Sharkia, Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/quality-assurance-section-head-at-tiba-starch-glucose-manufacturing-co-4507900727",
+   "apply_url": "https://eg.linkedin.com/jobs/view/quality-assurance-section-head-at-tiba-starch-glucose-manufacturing-co-4507900727",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2027-01-01T18:28:46.695875+00:00",
+   "posted": "2027-01-01T18:28:46.695875+00:00"
+  },
+  {
+   "title": "Data Automation Engineer",
+   "company": "Arrow Electronics",
+   "location": "Egypt",
+   "url": "https://eg.linkedin.com/jobs/view/data-automation-engineer-at-arrow-electronics-4343211516",
+   "apply_url": "https://eg.linkedin.com/jobs/view/data-automation-engineer-at-arrow-electronics-4343211516",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": false,
+   "first_seen": "2027-01-01T18:28:46.695875+00:00",
+   "posted": "2027-01-01T18:28:46.695875+00:00"
+  },
+  {
+   "title": "Senior QA Manager Automation & AI - Fully Remote",
+   "company": "SOFTGAMES",
+   "location": "Remote job",
+   "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+   "apply_url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+   "date": "2027-01-01T15:51:38+00:00",
+   "source": "Arbeitnow",
+   "remote": true,
+   "first_seen": "2027-01-01T18:28:46.695875+00:00",
+   "posted": "2027-01-01T15:51:38+00:00"
+  },
   {
    "title": "• Global Data Integrity & IT QA Manager | 10+ years – GxP, ALCOA++, Data Integrity, CSV, Quality Assurance.",
    "company": "@OPENVACANCIES2022",
@@ -24,45 +60,6 @@
    "posted": "2027-01-01T08:45:19+00:00"
   },
   {
-   "title": "Quality Assurance Engineer",
-   "company": "Air Arabia",
-   "location": "Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/quality-assurance-engineer-at-air-arabia-4507821053",
-   "apply_url": "https://eg.linkedin.com/jobs/view/quality-assurance-engineer-at-air-arabia-4507821053",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": false,
-   "closed": false,
-   "checked": "2026-12-31T22:18:24.078163+00:00",
-   "description": "Job Purpose\nAir Arabia Egypt is seeking a qualified and motivated Quality Assurance Engineer to support the effectiveness of the airline’s Quality Assurance and Compliance Monitoring System.\nKey Competency\nThe successful candidate should be able to transform audit and operational data into meaningful KPIs, trends, and management dashboards that provide clear oversight of departmental performance and enable early detection of deficiencies, recurring non-compliance, and areas requiring improvement.\nKey Responsibilities\nConduct audits, inspections, surveillance, and spot checks across airline operational departments in accordance with ECAA, IOSA, Company standards, and approved procedures.\nSupport the preparation and implementation of the Annual Quality Audit Plan.\nIdentify non-compliances, operational deficiencies, and recurring findings, and monitor corrective actions through effective closure.\nPerform root cause analysis and verify the effectiveness of corrective and preventive actions.\nDevelop, monitor, analyse, and plot departmental Quality and Operational KPIs using charts, and trend analysis.\nUse KPI results, audit findings, and performance trends to identify areas of underperformance, emerging deficiencies, and departments requiring enhanced oversight.\nPrepare Quality Performance Reports and management dashboards to support informed decision-making.\nConduct audits of suppliers, AMOs, GHAs, fuel providers, cargo operators, outstations, and other contracted service providers.\nSupport regulatory audits, IOSA activities, manual reviews, and liaison with relevant aviation authorities.\nMaintain accurate Quality Assurance records, findings, corrective actions, and compliance documentation.\nQualifications & Experience\nBachelor’s degree in Aircraft Engineering, Aviation Management, or equivalent aviation qualification.\nAt least three-year relevant experiences in Quality Assurance, Compliance Monitoring, airline operations, engineering, or aviation auditing.\nIOSA, ISO Le",
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Quality Assurance Section-Head.",
-   "company": "Tiba Starch & Glucose Manufacturing CO",
-   "location": "Qesm El Salahaia El Gadida, Sharkia, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/quality-assurance-section-head-at-tiba-starch-glucose-manufacturing-co-4507591340",
-   "apply_url": "https://eg.linkedin.com/jobs/view/quality-assurance-section-head-at-tiba-starch-glucose-manufacturing-co-4507591340",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-31T22:18:24.078163+00:00",
-   "posted": "2026-12-31T22:18:24.078163+00:00"
-  },
-  {
-   "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-   "company": "Timetoact Group",
-   "location": "Köln",
-   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-   "apply_url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-   "date": "2026-12-31T21:32:35+00:00",
-   "source": "Arbeitnow",
-   "remote": true,
-   "first_seen": "2027-01-01T02:54:09.853846+00:00",
-   "posted": "2026-12-31T21:32:35+00:00"
-  },
-  {
    "title": "Software Test Engineer",
    "company": "SwissPeak Partners GmbH",
    "location": "Remote job",
@@ -73,30 +70,6 @@
    "remote": true,
    "first_seen": "2026-12-31T22:18:24.078163+00:00",
    "posted": "2026-12-31T18:31:33+00:00"
-  },
-  {
-   "title": "Quality Engineer III",
-   "company": "geidea",
-   "location": "New Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/quality-engineer-iii-at-geidea-4507593139",
-   "apply_url": "https://eg.linkedin.com/jobs/view/quality-engineer-iii-at-geidea-4507593139",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-31T16:44:55.967582+00:00",
-   "posted": "2026-12-31T16:44:55.967582+00:00"
-  },
-  {
-   "title": "Automation QA Engineer - AI Systems (Senior Consultant) - AI Hub - Cairo",
-   "company": "EY",
-   "location": "Cairo, Cairo, Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/automation-qa-engineer-ai-systems-senior-consultant-ai-hub-cairo-at-ey-4411702011",
-   "apply_url": "https://eg.linkedin.com/jobs/view/automation-qa-engineer-ai-systems-senior-consultant-ai-hub-cairo-at-ey-4411702011",
-   "date": "2026-12-31",
-   "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2026-12-31T16:44:55.967582+00:00",
-   "posted": "2026-12-31T16:44:55.967582+00:00"
   },
   {
    "title": "🔹 QA Engineer",
