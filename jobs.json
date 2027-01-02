@@ -1,27 +1,84 @@
 {
- "updated": "2027-01-01T23:59:03.433880+00:00",
+ "updated": "2027-01-02T05:48:30.983319+00:00",
  "meta": {
   "attempted": {
-   "LinkedIn": "2027-01-01T23:59:03.433880+00:00",
+   "LinkedIn": "2027-01-02T05:48:30.983319+00:00",
    "Wuzzuf": "2026-12-04T12:36:52.806363+00:00",
-   "Telegram": "2027-01-01T23:59:03.433880+00:00"
+   "Telegram": "2027-01-02T05:48:30.983319+00:00"
   }
  },
  "jobs": [
   {
-   "title": "Data Automation Engineer",
-   "company": "Arrow Electronics",
-   "location": "Egypt",
-   "url": "https://eg.linkedin.com/jobs/view/data-automation-engineer-at-arrow-electronics-4343211516",
-   "apply_url": "https://eg.linkedin.com/jobs/view/data-automation-engineer-at-arrow-electronics-4343211516",
+   "title": "Software Development Engineer in Test II (SDET II)",
+   "company": "Sony Interactive Entertainment",
+   "location": "Greater Bristol Area, United Kingdom",
+   "url": "https://uk.linkedin.com/jobs/view/software-development-engineer-in-test-ii-sdet-ii-at-sony-interactive-entertainment-4465225696",
+   "apply_url": "https://uk.linkedin.com/jobs/view/software-development-engineer-in-test-ii-sdet-ii-at-sony-interactive-entertainment-4465225696",
    "date": "2027-01-01",
    "source": "LinkedIn",
-   "remote": false,
-   "first_seen": "2027-01-01T18:28:46.695875+00:00",
-   "posted": "2027-01-01T18:28:46.695875+00:00",
-   "closed": false,
-   "description": "Position\nData Automation Engineer\nJob Description\nAs a Data Automation Engineer, you will play a crucial role in developing and maintaining automated data processing systems. You will work closely with data analysts, and other stakeholders to design, implement, and optimize data pipelines, ensuring the efficient and accurate flow of data throughout the organization.\nWhat You'll Do\nDevelop and implement automated data pipelines for ingesting, processing, and storing structured and unstructured data.\nIntegrate data from various sources in both real-time and batch mechanisms and perform transformations to ensure consistency, accuracy, and reliability.\nImplement data quality checks and monitoring mechanisms to identify and address issues proactively.\nWrite code and scripts for automation of data processes using languages such as Python, Java, or Scala.\nLeverage ETL (Extract, Transform, Load) tools and frameworks [Apache spark, AWS Glue] for efficient data processing.\nCollaborate with other intelligent data teams.\nEnsure seamless data flow for machine learning and analytics applications.\nImplement monitoring systems to track data pipeline performance and identify areas for optimization.\nContinuously optimize data processes for efficiency and scalability.\nDocument data processes, system architecture, and codebase for knowledge sharing and future reference.\nKeep documentation up-to-date with any changes or enhancements to the data infrastructure.\nImplement and adhere to data security and compliance standards.\nCollaborate with security teams to ensure data protection and privacy.\nYou're a Perfect Fit If You Have\n1+ years of experience in data engineering, automation, or a related field.\nStrong understanding of data pipelines and data lifecycle management.\nProficiency in scripting languages like Python, Shell, or similar.\nExperience with data automation tools (Airflow, Luigi, etc.) a plus.\nExcellent analytical and problem-solving skills.\nStrong communication and collaboratio",
-   "checked": "2027-01-01T23:59:03.433880+00:00"
+   "remote": true,
+   "first_seen": "2027-01-02T05:48:30.983319+00:00",
+   "posted": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "title": "QA Automation Engineer (QA / AI Automation) - BSS Product Management Department (BSPMD)",
+   "company": "Rakuten",
+   "location": "Tokyo, Tokyo, Japan",
+   "url": "https://jp.linkedin.com/jobs/view/qa-automation-engineer-qa-ai-automation-bss-product-management-department-bspmd-at-rakuten-4476305719",
+   "apply_url": "https://jp.linkedin.com/jobs/view/qa-automation-engineer-qa-ai-automation-bss-product-management-department-bspmd-at-rakuten-4476305719",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2027-01-02T05:48:30.983319+00:00",
+   "posted": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "title": "SDET",
+   "company": "Kobie",
+   "location": "St. Petersburg, FL",
+   "url": "https://www.linkedin.com/jobs/view/sdet-at-kobie-4484124136",
+   "apply_url": "https://www.linkedin.com/jobs/view/sdet-at-kobie-4484124136",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2027-01-02T05:48:30.983319+00:00",
+   "posted": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "title": "Senior Software Development Engineer in Test, Confidential Computing - SDET",
+   "company": "NVIDIA",
+   "location": "Santa Clara, CA",
+   "url": "https://www.linkedin.com/jobs/view/senior-software-development-engineer-in-test-confidential-computing-sdet-at-nvidia-4506781269",
+   "apply_url": "https://www.linkedin.com/jobs/view/senior-software-development-engineer-in-test-confidential-computing-sdet-at-nvidia-4506781269",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2027-01-02T05:48:30.983319+00:00",
+   "posted": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "title": "Sr./Lead QA Automation Engineer(C#) – AI Agent",
+   "company": "SimCorp",
+   "location": "Noida, Uttar Pradesh, India",
+   "url": "https://in.linkedin.com/jobs/view/sr-lead-qa-automation-engineer-c%23-%E2%80%93-ai-agent-at-simcorp-4476152793",
+   "apply_url": "https://in.linkedin.com/jobs/view/sr-lead-qa-automation-engineer-c%23-%E2%80%93-ai-agent-at-simcorp-4476152793",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2027-01-02T05:48:30.983319+00:00",
+   "posted": "2027-01-01T23:59:00+00:00"
+  },
+  {
+   "title": "SDET-||— Software Development Engineer in Test",
+   "company": "CoinSwitch",
+   "location": "Greater Bengaluru Area",
+   "url": "https://in.linkedin.com/jobs/view/sdet-%E2%80%94-software-development-engineer-in-test-at-coinswitch-4492427338",
+   "apply_url": "https://in.linkedin.com/jobs/view/sdet-%E2%80%94-software-development-engineer-in-test-at-coinswitch-4492427338",
+   "date": "2027-01-01",
+   "source": "LinkedIn",
+   "remote": true,
+   "first_seen": "2027-01-02T05:48:30.983319+00:00",
+   "posted": "2027-01-01T23:59:00+00:00"
   },
   {
    "title": "Senior QA Manager Automation & AI - Fully Remote",
